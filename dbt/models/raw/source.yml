@@ -1,0 +1,44 @@
+# models/sources.yml
+version: 2
+
+sources:
+  - name: raw               
+    schema: raw           
+    tables:
+      - name: raw_eia_energy     # Table created from EIA API
+      - name: raw_api_energy # Table created from FastAPI enrichment
+
+
+# -------------------------
+# SILVER / TRANSFORMED MODELS
+# -------------------------
+models:
+  - name: eia_energy_clean
+    description: "Cleaned EIA energy data"
+    columns:
+
+      - name: period
+        tests:
+          - not_null
+
+      - name: msn
+        tests:
+          - not_null
+  - name: api_energy_clean
+    description: "Cleaned FastAPI energy data"
+    columns:
+
+      - name: period
+        tests:
+          - not_null
+
+      - name: msn
+        tests:
+          - not_null
+
+# -------------------------
+# ANALYTICS / AGGREGATED MODELS
+# -------------------------
+  - name: monthly_summary
+    description: "Aggregated monthly energy summary from silver tables"
+    columns: []

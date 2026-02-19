@@ -1,0 +1,985 @@
+fastapi_msn,eia_msn,energy_category,sector,description
+FAST0001,ARICBUS,Other,Industrial,Asphalt and Road Oil Consumed by the Industrial Sector in Trillion Btu
+FAST0002,ARTCBUS,Other,Other,Asphalt and Road Oil Product Supplied in Trillion Btu
+FAST0003,AVTCPUS,Petroleum,Other,Aviation Gasoline Product Supplied in Thousand Barrels per Day
+FAST0004,B1IMPUS,Petroleum,Other,Renewable Diesel Fuel Imports in Thousand Barrels
+FAST0005,B1LCBUS,Petroleum,Other,Renewable Diesel Fuel Losses and Co-products in Trillion Btu
+FAST0006,BDACBUS,Biofuels,Transportation,Biodiesel Consumed by the Transportation Sector in Trillion Btu
+FAST0007,BDNIPUS,Biofuels,Other,Biodiesel Net Imports in Thousand Barrels
+FAST0008,BDTCMUS,Biofuels,Other,Biodiesel Consumption in Million Gallons
+FAST0009,BFTCBUS,Biofuels,Other,Biofuels Consumption in Trillion Btu
+FAST0010,BMACEUS,Biomass,Transportation,Biomass Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0011,BOPRBUS,Biofuels,Other,Other Biofuels Production in Trillion Btu
+FAST0012,BTL9SUS,Other,Electric Power,"Battery Storage Electric Power Sector Generating Units, Usage Factor in Percent"
+FAST0013,CLACBUS,Coal,Transportation,Coal Consumed by the Transportation Sector in Trillion Btu
+FAST0014,CLCCBUS,Coal,Commercial,Coal Consumed by the Commercial Sector in Trillion Btu
+FAST0015,CLEIBUS,Coal,Electric Power,Coal Consumed by the Electric Power Sector in Trillion Btu
+FAST0016,CLERDUS,Coal,Other,"Average Cost of Coal Receipts at Electric Generating Plants in Dollars per Million Btu, Including Taxes"
+FAST0017,CLICBUS,Coal,Industrial,Coal Consumed by the Industrial Sector in Trillion Btu
+FAST0018,CLIMBUS,Coal,Other,Coal Imports in Trillion Btu
+FAST0019,CLOCPUS,Coal,Industrial,"Coal Consumed by the Other Industrial Sector, Total in Thousand Short Tons"
+FAST0020,CLPRBUS,Coal,Other,Coal Production in Trillion Btu
+FAST0021,COFMUCL,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports From Colombia in Dollars per Barrel
+FAST0022,COFMUNT,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports From All Non-OPEC Countries in Dollars per Barrel
+FAST0023,COIMUOP,Petroleum,Other,Average Landed Cost of Crude Oil Imports From All OPEC Countries in Dollars per Barrel
+FAST0024,COIMUSA,Petroleum,Other,Average Landed Cost of Crude Oil Imports From Saudi Arabia in Dollars per Barrel
+FAST0025,COIMUUS,Petroleum,Other,Average Landed Cost of Crude Oil Imports in Dollars per Barrel
+FAST0026,CONIBUS,Petroleum,Other,Crude Oil Net Imports in Quadrillion Btu
+FAST0027,CPUCIUS,Other,Other,Consumer Price Index (Urban) in Index 1982-1984 = 100
+FAST0028,CYCASUS,Natural Gas,Other,"Natural Gas Combined Cycle Plants Generating Units, Capacity Factor in Percent"
+FAST0029,CYI9SUS,Natural Gas,Industrial,"Natural Gas Combined Cycle Plants Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0030,D2RCAUS,Other,Other,Average Cost of Residential Heating Oil in Real (1982-1984) Dollars per Million Btu
+FAST0031,DFCCEUS,Other,Commercial,Distillate Fuel Oil Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0032,DFICBUS,Other,Industrial,Distillate Fuel Oil Consumed by the Industrial Sector in Trillion Btu
+FAST0033,DFIMPUS,Other,Other,Distillate Fuel Oil Imports in Thousand Barrels per Day
+FAST0034,DFROPUS,Other,Other,Distillate Fuel Oil Refinery and Blender Net Production in Thousand Barrels per Day
+FAST0035,ELC5PUS,Electricity,Commercial,"Electricity Net Generation Total (including from sources not shown), Commercial Sector in Million Kilowatthours"
+FAST0036,ELGBPUS,Other,Total,"Total Electric, Net Summer Capacity in Million Kilowatts"
+FAST0037,ELI9PUS,Other,Industrial,"Total Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0038,ELIMBUS,Electricity,Other,Electricity Imports in Trillion Btu
+FAST0039,ELNIBUS,Electricity,Electric Power,Electric Power Sector Electricity Net Imports in Trillion Btu
+FAST0040,ELUNPUS,Other,Other,Transmission and Distribution Losses and Unaccounted for in Million Kilowatthours
+FAST0041,ENPRPUS,Other,Other,Fuel Ethanol Production in Thousand Barrels
+FAST0042,ESACUUS,Electricity,Other,"Average Price of Electricity to Ultimate Customers, Transportation in Cents per Kilowatthour, Including Taxes"
+FAST0043,ESCCEUS,Other,Electric Power,Commercial Share of Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0044,ESRCBUS,Electricity,Residential,Electricity Sales to Ultimate Customers in the Residential Sector in Trillion Btu
+FAST0045,ESRCOUS,Electricity,Other,Average Cost of Residential Electricity in Real (1982-1984) Cents per Kilowatthour
+FAST0046,ESRCPUS,Electricity,Other,"Electricity Sales to Ultimate Customers, Residential in Million Kilowatthours"
+FAST0047,ESTCPUS,Electricity,Total,"Electricity Sales to Ultimate Customers, Total in Million Kilowatthours"
+FAST0048,EV2CNUS,Other,Other,Number of level 2 charging ports in Number
+FAST0049,EVCHPUS,Other,Total,Total number of locations in Number
+FAST0050,EVPPPUS,Other,Other,Number of locations with public and private ports in Number
+FAST0051,FFL9PUS,Fossil Fuels,Electric Power,"Fossil Fuels Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0052,HLACEUS,Other,Transportation,HGL Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0053,HLEXPUS,Other,Total,Total Hydrocarbon Gas Liquids Exports in Thousand Barrels per Day
+FAST0054,HLRCBUS,Petroleum,Residential,Propane Consumed by the Residential Sector in Trillion Btu
+FAST0055,HLRCEUS,Other,Residential,HGL Residential Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0056,JFACEUS,Petroleum,Transportation,Jet Fuel Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0057,JFPSPUS,Petroleum,Other,"Jet Fuel Stocks, End of Period in Million Barrels"
+FAST0058,JKTCUUS,Petroleum,Other,Average Refiner Price of Kerosene-Type Jet Fuel to End Users in Dollars per Gallon Excluding Taxes
+FAST0059,KSICEUS,Other,Industrial,Kerosene Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0060,KSTCPUS,Other,Other,Kerosene Product Supplied in Thousand Barrels per Day
+FAST0061,LNEXPCH,Natural Gas,Other,Natural Gas Exports to China in Billion Cubic Feet
+FAST0062,LNEXPIH,Natural Gas,Other,Natural Gas Exports to India in Billion Cubic Feet
+FAST0063,LNEXPSP,Natural Gas,Other,Natural Gas Exports to Spain in Billion Cubic Feet
+FAST0064,LNIMPOM,Natural Gas,Other,Natural Gas Imports from Oman in Billion Cubic Feet
+FAST0065,LUACEUS,Other,Transportation,Lubricants Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0066,MGICPUS,Petroleum,Industrial,Motor Gasoline Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0067,MGWHUUS,Petroleum,Other,Average Refiner Price of Finished Motor Gasoline for Resale in Dollars per Gallon Excluding Taxes
+FAST0068,NGAJPUS,Natural Gas,Other,Natural Gas Balancing Item in Billion Cubic Feet
+FAST0069,NGCCSUS,Other,Commercial,Percentage of Commercial Sector Consumption for Which Price Data Are Available in Percent
+FAST0070,NGEGPUS,Natural Gas,Electric Power,"Electricity Net Generation From Natural Gas, Electric Power Sector in Million Kilowatthours"
+FAST0071,NGETPUS,Natural Gas,All Sectors,"Electricity Net Generation From Natural Gas, All Sectors in Million Kilowatthours"
+FAST0072,NGI5PUS,Natural Gas,Industrial,"Electricity Net Generation From Natural Gas, Industrial Sector in Million Kilowatthours"
+FAST0073,NGL1PUS,Natural Gas,Electric Power,"Natural Gas Consumption for Electricity Generation, Electric Power Sector in Billion Cubic Feet"
+FAST0074,NGL9PUS,Natural Gas,Electric Power,"Natural Gas Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0075,NGNFPUS,Natural Gas,Other,Natural Gas Non-Combustion Consumption in Billion Cubic Feet
+FAST0076,NGUSPUS,Natural Gas,Total,"Natural Gas in Underground Storage, End of Period, Total in Billion Cubic Feet"
+FAST0077,NGWCPUS,Other,Other,"Change in Working Gas From Same Period Previous Year, Volume in Billion Cubic Feet"
+FAST0078,NNTCEUS,Natural Gas,Other,"Natural Gas, Excluding Supplemental Gaseous Fuels, CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0079,NUL9SUS,Nuclear,Electric Power,"Nuclear Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0080,OGNRPON,Natural Gas,Other,"Crude Oil and Natural Gas Rotary Rigs in Operation, Onshore in Number of Rigs"
+FAST0081,OGWSPUS,Other,Other,Active Well Service Rig Count in Number of Rigs
+FAST0082,OJI1BUS,Electricity,Industrial,"Other Fossil Gases Consumption for Electricity Generation, Industrial Sector in Trillion Btu"
+FAST0083,OLECPUS,Petroleum,All Sectors,"Other Petroleum Liquids Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Thousand Barrels"
+FAST0084,OMNIVUS,Other,Other,Non-Energy Balance in Million Dollars
+FAST0085,OPACBUS,Other,Transportation,Other Products Consumed by the Transportation Sector in Trillion Btu
+FAST0086,OTECBUS,Electricity,All Sectors,"Other Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Trillion Btu"
+FAST0087,OTI3BUS,Electricity,Industrial,"Other Consumption for Electricity Generation and Useful Thermal Output, Industrial Sector in Trillion Btu"
+FAST0088,OTNFPUS,Petroleum,Other,Other Petroleum Non-Combusiton Consumption in Thousand Barrels per Day
+FAST0089,PAC5PUS,Petroleum,Commercial,"Electricity Net Generation From Petroleum, Commercial Sector in Million Kilowatthours"
+FAST0090,PACCPUS,Petroleum,Commercial,Total Petroleum Consumed by the Commercial Sector in Thousand Barrels per Day
+FAST0091,PAEGPUS,Petroleum,Electric Power,"Electricity Net Generation From Petroleum, Electric Power Sector in Million Kilowatthours"
+FAST0092,PAEIEUS,Petroleum,Electric Power,Petroleum Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0093,PAEKPUS,Petroleum,Electric Power,"Total Petroleum Stocks, Electric Power Sector, End of Period in Thousand Barrels"
+FAST0094,PAEXVUS,Petroleum,Other,Petroleum Exports in Million Dollars
+FAST0095,PAI5PUS,Petroleum,Industrial,"Electricity Net Generation From Petroleum, Industrial Sector in Million Kilowatthours"
+FAST0096,PAIMPCN,Petroleum,Other,Petroleum Imports From Canada in Thousand Barrels per Day
+FAST0097,PAIMPNT,Petroleum,Total,Petroleum Imports From Total Non-OPEC Countries in Thousand Barrels per Day
+FAST0098,PAIMPUA,Petroleum,Other,Petroleum Imports from United Arab Emirates in Thousand Barrels per Day
+FAST0099,PAL9SUS,Petroleum,Electric Power,"Petroleum Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0100,PASCPUS,Petroleum,Other,Petroleum Stock Change in Thousand Barrels per Day
+FAST0101,PCEIEUS,Petroleum,Electric Power,Petroleum Coke Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0102,PCERDUS,Petroleum,Other,"Average Cost of Petroleum Coke Receipts at Electric Generating Plants in Dollars per Million Btu, Including Taxes"
+FAST0103,PMEXBUS,Petroleum,Total,"Total Petroleum, Excluding Biofuels, Exports in Trillion Btu"
+FAST0104,PMICEUS,Petroleum,Industrial,"Petroleum, Excluding Biofuels, Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0105,PMTCEUS,Petroleum,Other,"Petroleum, Excluding Biofuels, CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0106,PQTCPUS,Petroleum,Other,Propane Product Supplied in Thousand Barrels per Day
+FAST0107,PRTCUUS,Petroleum,Other,Average Refiner Price of Propane (Consumer Grade) to End Users in Dollars per Gallon Excluding Taxes
+FAST0108,PZPSPUS,Petroleum,Other,Propane/Propylene Stocks in Million Barrels
+FAST0109,PZTCBUS,Petroleum,Other,Propane/Propylene Product Supplied in Trillion Btu
+FAST0110,RAIMUUS,Petroleum,Other,"Average Refiner Acquisition Cost of Crude Oil, Imported in Dollars per Barrel"
+FAST0111,REC9PUS,Renewable,Commercial,"Renewable Energy Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0112,RERCBUS,Renewable,Residential,Total Renewable Energy Consumed by the Residential Sector in Trillion Btu
+FAST0113,RFACBUS,Other,Transportation,Residual Fuel Oil Consumed by the Transportation Sector in Trillion Btu
+FAST0114,RFCCBUS,Other,Commercial,Residual Fuel Oil Consumed by the Commercial Sector in Trillion Btu
+FAST0115,RFCCEUS,Other,Commercial,Residual Fuel Oil Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0116,RFCCPUS,Other,Commercial,Residual Fuel Oil Consumed by the Commercial Sector in Thousand Barrels per Day
+FAST0117,RFL1PUS,Electricity,Electric Power,"Residual Fuel Oil Consumption for Electricity Generation, Electric Power Sector in Thousand Barrels"
+FAST0118,RQEXBUS,Petroleum,Other,"Petroleum Products, Excluding Biofuels, Exports in Trillion Btu"
+FAST0119,SOC7PUS,Solar,Commercial,Small-Scale Solar Photovoltaic Generation: Commercial Sector in Million Kilowatthours
+FAST0120,SOETPUS,Solar,All Sectors,"Electricity Net Generation From Solar, All Sectors in Million Kilowatthours"
+FAST0121,TEAJBUS,Other,Other,Primary Energy Stock Change and Other in Trillion Btu
+FAST0122,TECCEUS,Other,Commercial,Total Energy Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0123,TEICEUS,Other,Industrial,Total Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0124,TNCCBUS,Other,Commercial,End-Use Energy Consumed by the Commercial Sector in Trillion Btu
+FAST0125,WDC9PUS,Biomass,Commercial,"Wood Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0126,WDEPBUS,Electricity,All Sectors,"Wood Consumption for Electricity Generation, All Sectors in Trillion Btu"
+FAST0127,WDETPUS,Electricity,All Sectors,"Electricity Net Generation From Wood, All Sectors in Million Kilowatthours"
+FAST0128,WSGBPUS,Biomass,Other,"Waste, Net Summer Capacity in Million Kilowatts"
+FAST0129,WYEGBUS,Wind,Electric Power,Wind Energy Consumed by the Electric Power Sector in Trillion Btu
+FAST0130,WYEGPUS,Wind,Electric Power,"Electricity Net Generation From Wind, Electric Power Sector in Million Kilowatthours"
+FAST0131,WYICBUS,Wind,Industrial,Wind Energy Consumed by the Industrial Sector in Trillion Btu
+FAST0132,ZWHDPUS,Other,Other,"Heating Degree-Days, United States in Number"
+FAST0133,AVACBUS,Petroleum,Transportation,Aviation Gasoline Consumed by the Transportation Sector in Trillion Btu
+FAST0134,AVTCEUS,Petroleum,Other,Aviation Gasoline CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0135,B1EXPUS,Petroleum,Other,Renewable Diesel Fuel Exports in Thousand Barrels
+FAST0136,B1PRMUS,Petroleum,Other,Renewable Diesel Fuel Production in Million Gallons
+FAST0137,B1TCBUS,Petroleum,Other,Renewable Diesel Fuel Consumption in Trillion Btu
+FAST0138,BDEXPUS,Biofuels,Other,Biodiesel Exports in Thousand Barrels
+FAST0139,BDFDBUS,Biofuels,Other,Biodiesel Feedstock in Trillion Btu
+FAST0140,BFPRBUS,Biofuels,Other,Biofuels Production in Trillion Btu
+FAST0141,BMEXBUS,Biomass,Other,Biomass Exports in Quadrillion Btu
+FAST0142,BMICEUS,Biomass,Industrial,Biomass Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0143,BMNIBUS,Biomass,Other,Biomass Net Imports in Quadrillion Btu
+FAST0144,BMRCBUS,Biomass,Residential,Biomass Energy Consumed by the Residential Sector in Trillion Btu
+FAST0145,BOIMPUS,Biofuels,Other,Other Biofuels Imports in Thousand Barrels
+FAST0146,BTL9PUS,Other,Electric Power,"Battery Storage Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0147,CKTCEUS,Coal,Other,"Coal, Including Coal Coke Net Imports, CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0148,CLACPUS,Coal,Transportation,Coal Consumed by the Transportation Sector in Thousand Short Tons
+FAST0149,CLC9PUS,Coal,Commercial,"Coal Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0150,CLEPPUS,Coal,All Sectors,"Coal Consumption for Electricity Generation, All Sectors in Thousand Short Tons"
+FAST0151,CLGBPUS,Coal,Other,"Coal, Net Summer Capacity in Million Kilowatts"
+FAST0152,CLI9SUS,Coal,Industrial,"Coal Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0153,CLICEUS,Coal,Industrial,Coal Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0154,CLIMPUS,Coal,Other,Coal Imports in Thousand Short Tons
+FAST0155,CLLUPUS,Coal,Other,Coal Losses and Unaccounted for in Thousand Short Tons
+FAST0156,CLNFBUS,Coal,Other,Coal Non-Combustion Consumption in Quadrillion Btu
+FAST0157,CLNIPUS,Coal,Other,Coal Net Imports in Thousand Short Tons
+FAST0158,CLPSPUS,Coal,Total,"Coal Stocks, Total, End of Period in Thousand Short Tons"
+FAST0159,CLRCPUS,Coal,Residential,Coal Consumed by the Residential Sector in Thousand Short Tons
+FAST0160,CLSCPUS,Coal,Other,Coal Stock Change in Thousand Short Tons
+FAST0161,CLSJPUS,Coal,Total,"Coal Stocks, End-Use Sectors Total, End of Period in Thousand Short Tons"
+FAST0162,CLSOPUS,Coal,Industrial,"Coal Stocks, Industrial Sector, Other, End of Period in Thousand Short Tons"
+FAST0163,COFMUUS,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports in Dollars per Barrel
+FAST0164,COIMBUS,Petroleum,Other,Crude Oil Imports in Trillion Btu
+FAST0165,COIMPUS,Petroleum,Total,"Crude Oil Imports, Total in Thousand Barrels per Day"
+FAST0166,COIMUAQ,Petroleum,Other,Average Landed Cost of Crude Oil Imports From Angola in Dollars per Barrel
+FAST0167,COSQPUS,Petroleum,Other,"Crude Oil Stocks, Strategic Petroleum Reserve, End of Period in Million Barrels"
+FAST0168,DFPSPUS,Other,Other,"Distillate Fuel Oil Stocks, End of Period in Million Barrels"
+FAST0169,DFRCEUS,Other,Residential,Distillate Fuel Oil Residential Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0170,DFRCPUS,Other,Residential,Distillate Fuel Oil Consumed by the Residential Sector in Thousand Barrels per Day
+FAST0171,DKEPPUS,Electricity,All Sectors,"Distillate Fuel Oil Consumption for Electricity Generation, All Sectors in Thousand Barrels"
+FAST0172,ELL9PUS,Other,Electric Power,"Total Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0173,ELNIPUS,Electricity,Other,Electricity Net Imports in Million Kilowatthours
+FAST0174,ELTCPUS,Electricity,Total,"Electricity End Use, Total in Million Kilowatthours"
+FAST0175,ESTCBUS,Electricity,Other,Electricity Sales to Ultimate Customers in the End-Use Sectors in Trillion Btu
+FAST0176,EV0CNUS,Other,Other,Number of legacy charging ports in Number
+FAST0177,EV1CNUS,Other,Other,Number of level 1 charging ports in Number
+FAST0178,EVCHNUS,Other,Total,Total number of ports in Number
+FAST0179,EVNOPUS,Other,Other,Number of locations with non-networked ports only in Number
+FAST0180,EVPVPUS,Other,Other,Number of locations with private ports only in Number
+FAST0181,GEFFBUS,Fossil Fuels,Other,"Geothermal Energy Consumption, Fossil Fuel Equivalent in Trillion Btu"
+FAST0182,GEGBPUS,Geothermal,Other,"Geothermal, Net Summer Capacity in Million Kilowatts"
+FAST0183,GEI9PUS,Geothermal,Industrial,"Geothermal Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0184,HLACBUS,Petroleum,Transportation,Propane Consumed by the Transportation Sector in Trillion Btu
+FAST0185,HLICEUS,Other,Industrial,HGL Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0186,HPC9SUS,Hydro,Commercial,"Hydroelectric Pumped Storage Commercial Sector Generating Units, Usage Factor in Percent"
+FAST0187,HPETPUS,Electricity,All Sectors,"Electricity Net Generation From Hydroelectric Pumped Storage, All Sectors in Million Kilowatthours"
+FAST0188,HPL9PUS,Hydro,Electric Power,"Hydroelectric Pumped Storage Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0189,HVCASUS,Hydro,Other,"Hydroelectric Generating Units, Capacity Factor in Percent"
+FAST0190,JFACPUS,Petroleum,Transportation,Jet Fuel Consumed by the Transportation Sector in Thousand Barrels per Day
+FAST0191,JFROPUS,Petroleum,Other,Jet Fuel Refinery and Blender Net Production in Thousand Barrels per Day
+FAST0192,KSCCBUS,Other,Commercial,Kerosene Consumed by the Commercial Sector in Trillion Btu
+FAST0193,KSTCEUS,Other,Other,Kerosene CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0194,LNIMPAG,Natural Gas,Other,Natural Gas Imports from Algeria in Billion Cubic Feet
+FAST0195,LNIMPOT,Natural Gas,Other,Natural Gas Imports from Other Countries in Billion Cubic Feet
+FAST0196,LNIMPYE,Natural Gas,Other,Natural Gas Imports from Yemen in Billion Cubic Feet
+FAST0197,LUTCPUS,Other,Other,Lubricants Product Supplied in Thousand Barrels per Day
+FAST0198,MGUCUUS,Petroleum,Other,"All Grades of Gasoline, U.S. City Average Retail Price in Dollars per Gallon Including Taxes"
+FAST0199,MMCCEUS,Petroleum,Commercial,"Motor Gasoline, Excluding Ethanol, Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0200,MMICEUS,Petroleum,Industrial,"Motor Gasoline, Excluding Ethanol, Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0201,NGEISUS,Other,Electric Power,Percentage of Electric Power Sector Consumption for Which Price Data Are Available in Percent
+FAST0202,NGEXBUS,Natural Gas,Other,Natural Gas Exports in Trillion Btu
+FAST0203,NGEXPUS,Natural Gas,Total,Total Natural Gas Exports in Billion Cubic Feet
+FAST0204,NGIMPCN,Natural Gas,Other,Natural Gas Imports from Canada in Billion Cubic Feet
+FAST0205,NGNFBUS,Natural Gas,Other,Natural Gas Non-Combustion Consumption in Quadrillion Btu
+FAST0206,NGPRBUS,Natural Gas,Other,Natural Gas (Dry) Production in Trillion Btu
+FAST0207,NGRCPUS,Natural Gas,Residential,Natural Gas Consumed by the Residential Sector in Billion Cubic Feet
+FAST0208,NGSFPUS,Other,Other,Supplemental Gaseous Fuels in Billion Cubic Feet
+FAST0209,NLPRBUS,Natural Gas,Other,Natural Gas Plant Liquids Production in Trillion Btu
+FAST0210,NNRCEUS,Natural Gas,Residential,"Natural Gas, Excluding Supplemental Gaseous Fuels, Residential Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0211,NUI9SUS,Nuclear,Industrial,"Nuclear Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0212,NYCASUS,Natural Gas,Other,"Natural Gas Conventional Steam Plants Generating Units, Capacity Factor in Percent"
+FAST0213,OGPFPUS,Petroleum,Total,"Crude Oil Wells, Total Footage Drilled in Thousand Feet"
+FAST0214,OJETPUS,Electricity,All Sectors,"Electricity Net Generation From Other Fossil Gases, All Sectors in Million Kilowatthours"
+FAST0215,OJI3BUS,Electricity,Industrial,"Other Fossil Gases Consumption for Electricity Generation and Useful Thermal Output, Industrial Sector in Trillion Btu"
+FAST0216,OLRIPUS,Other,Other,Other Liquids Refinery and Blender Net Inputs in Thousand Barrels per Day
+FAST0217,PAC9SUS,Petroleum,Commercial,"Petroleum Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0218,PACASUS,Petroleum,Other,"Petroleum Generating Units, Capacity Factor in Percent"
+FAST0219,PAEXPMX,Petroleum,Other,Petroleum Exports to Mexico in Thousand Barrels per Day
+FAST0220,PAI1PUS,Petroleum,Industrial,"Petroleum Consumption for Electricity Generation, Industrial Sector in Thousand Barrels"
+FAST0221,PAIMPBZ,Petroleum,Other,Petroleum Imports From Brazil in Thousand Barrels per Day
+FAST0222,PAIMPEN,Petroleum,Other,Petroleum Imports from Ecuador in Thousand Barrels per Day
+FAST0223,PANIPUS,Petroleum,Other,Petroleum Net Imports in Thousand Barrels per Day
+FAST0224,PATCBUS,Petroleum,Total,Total Petroleum Products Supplied in Trillion Btu
+FAST0225,PATWPUS,Petroleum,Other,"Wells Drilled, Crude Oil in Number"
+FAST0226,PCEIMUS,Petroleum,Electric Power,"Petroleum Coke Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Thousand Short Tons"
+FAST0227,PCICBUS,Petroleum,Industrial,Petroleum Coke Consumed by the Industrial Sector in Trillion Btu
+FAST0228,PCNFBUS,Petroleum,Other,Petroleum Coke Non-Combustion Consumption in Quadrillion Btu
+FAST0229,PCTCBUS,Petroleum,Other,Petroleum Coke Product Supplied in Trillion Btu
+FAST0230,PCTCEUS,Petroleum,Other,Petroleum Coke CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0231,PFNFPUS,Other,Other,Petrochemical Feedstocks Non-Combustion Consumption in Thousand Barrels per Day
+FAST0232,PTEIPUS,Petroleum,Electric Power,"Total Petroleum Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Thousand Barrels"
+FAST0233,PZICPUS,Petroleum,Industrial,Propane/Propylene Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0234,RADMUUS,Petroleum,Other,"Average Refiner Acquisition Cost of Crude Oil, Domestic in Dollars per Barrel"
+FAST0235,RBTCUUS,Other,Other,"Average Refiner Price of Residual Fuel Oil, Sulfur Content Less Than or Equal to 1 Percent, Sales to End Users in Dollars per Gallon Excluding Taxes"
+FAST0236,RECCBUS,Renewable,Commercial,Total Renewable Energy Consumed by the Commercial Sector in Trillion Btu
+FAST0237,RRRTUUS,Petroleum,Other,"Regular Motor Gasoline, Reformulated Gasoline Areas, Average Retail Price in Dollars per Gallon Including Taxes"
+FAST0238,SHI9SUS,Solar,Industrial,"Solar Thermal Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0239,SOCCBUS,Solar,Commercial,Solar Energy Consumed by the Commercial Sector in Trillion Btu
+FAST0240,SOEGBUS,Solar,Electric Power,Utility-Scale Solar Energy Consumption for Electricity: Electric Power Sector in Trillion Btu
+FAST0241,TEIMBUS,Other,Total,Total Primary Energy Imports in Trillion Btu
+FAST0242,TEIMVUS,Other,Other,Energy Imports in Million Dollars
+FAST0243,TEPRBUS,Other,Total,Total Primary Energy Production in Trillion Btu
+FAST0244,TESSBUS,Other,Total,Total Energy Consumed by the End-Use-Sectors in Trillion Btu
+FAST0245,WDEGPUS,Electricity,Electric Power,"Electricity Net Generation From Wood, Electric Power Sector in Million Kilowatthours"
+FAST0246,WDL9PUS,Biomass,Electric Power,"Wood Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0247,WDRCBUS,Biomass,Residential,Wood Energy Consumed by the Residential Sector in Trillion Btu
+FAST0248,WSC5PUS,Electricity,Commercial,"Electricity Net Generation From Waste, Commercial Sector in Million Kilowatthours"
+FAST0249,WSEIBUS,Electricity,Electric Power,"Waste Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Trillion Btu"
+FAST0250,WSTCEUS,Biomass,Other,Biomass Waste CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0251,WYCASUS,Wind,Other,"Wind Generating Units, Capacity Factor in Percent"
+FAST0252,WYETPUS,Wind,All Sectors,"Electricity Net Generation From Wind, All Sectors in Million Kilowatthours"
+FAST0253,WYFFBUS,Wind,Other,"Wind Energy Consumption, Fossil Fuel Equivalent in Trillion Btu"
+FAST0254,WYI9SUS,Wind,Industrial,"Wind Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0255,ZWCDPC2,Other,Other,"Cooling Degree-Days, Middle Atlantic in Number"
+FAST0256,ZWCDPC4,Other,Other,"Cooling Degree-Days, West North Central in Number"
+FAST0257,ZWHDPC8,Other,Other,"Heating Degree-Days, Mountain in Number"
+FAST0258,ARICPUS,Other,Industrial,Asphalt and Road Oil Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0259,ARNFPUS,Other,Other,Asphalt & Road Oil Non-Combustion Consumption in Thousand Barrels per Day
+FAST0260,ARTCPUS,Other,Other,Asphalt and Road Oil Product Supplied in Thousand Barrels per Day
+FAST0261,B1NIPUS,Petroleum,Other,Renewable Diesel Fuels Net Imports in Thousand Barrels
+FAST0262,BDSCPUS,Biofuels,Other,Biodiesel Stock Change in Thousand Barrels
+FAST0263,BDTCPUS,Biofuels,Other,Biodiesel Consumption in Thousand Barrels
+FAST0264,BFLCBUS,Biomass,Industrial,Biomass Losses and Co-products in the Industrial Sector in Trillion Btu
+FAST0265,BMC9SUS,Biomass,Commercial,"Biomass Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0266,BML9SUS,Biomass,Electric Power,"Biomass Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0267,BMTCEUS,Biomass,Other,Biomass CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0268,BOLCBUS,Biofuels,Other,Other Biofuels Losses and Co-products in Trillion Btu
+FAST0269,BOTCBUS,Biofuels,Other,Other Biofuels Consumption in Trillion Btu
+FAST0270,CLC9SUS,Coal,Commercial,"Coal Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0271,CLCASUS,Coal,Other,"Coal Generating Units, Capacity Factor in Percent"
+FAST0272,CLEIEUS,Coal,Electric Power,Coal Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0273,CLL1PUS,Coal,Electric Power,"Coal Consumption for Electricity Generation, Electric Power Sector in Thousand Short Tons"
+FAST0274,CLL9PUS,Coal,Electric Power,"Coal Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0275,CLSDPUS,Coal,Other,"Coal Stocks, Producers and Distributors, End of Period in Thousand Short Tons"
+FAST0276,COIMUUK,Petroleum,Other,Average Landed Cost of Crude Oil Imports From United Kingdom in Dollars per Barrel
+FAST0277,CYC9SUS,Natural Gas,Commercial,"Natural Gas Combined Cycle Plants Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0278,DFACPUS,Other,Transportation,Distillate Fuel Oil Consumed by the Transportation Sector in Thousand Barrels per Day
+FAST0279,DFEXPUS,Other,Other,Distillate Fuel Oil Exports in Thousand Barrels per Day
+FAST0280,DFONUUS,Petroleum,Other,On-Highway Diesel Fuel Average Price in Dollars per Gallon Including Taxes
+FAST0281,DFTCBUS,Other,Other,Distillate Fuel Oil Product Supplied in Trillion Btu
+FAST0282,DSWHUUS,Petroleum,Other,Average Refiner Price of No. 2 Diesel Fuel for Resale in Dollars per Gallon Excluding Taxes
+FAST0283,ELEGPUS,Electricity,Electric Power,"Electricity Net Generation Total (including from sources not shown), Electric Power Sector in Million Kilowatthours"
+FAST0284,EMFDBUS,Other,Other,"Fuel Ethanol, Excluding Denaturant, Feedstock in Trillion Btu"
+FAST0285,ENTCBUS,Other,Other,Fuel Ethanol Consumption in Trillion Btu
+FAST0286,ESACBUS,Electricity,Transportation,Electricity Sales to Ultimate Customers in the Transportation Sector in Trillion Btu
+FAST0287,ESCMUUS,Electricity,Other,"Average Price of Electricity to Ultimate Customers, Commercial in Cents per Kilowatthour, Including Taxes"
+FAST0288,EVDCNUS,Other,Other,Number of DC fast charging ports in Number
+FAST0289,FFGBPUS,Fossil Fuels,Other,"Fossil Fuels, Net Summer Capacity in Million Kilowatts"
+FAST0290,GEI9SUS,Geothermal,Industrial,"Geothermal Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0291,HLICBUS,Other,Industrial,Total Hydrocarbon Gas Liquids Consumed by the Industrial Sector in Trillion Btu
+FAST0292,HLROPUS,Other,Total,Total Hydrocarbon Gas Liquids Refinery and Blender Net Production in Thousand Barrels per Day
+FAST0293,HPI9SUS,Hydro,Industrial,"Hydroelectric Pumped Storage Industrial Sector Generating Units, Usage Factor in Percent"
+FAST0294,HVCCBUS,Hydro,Commercial,Conventional Hydroelectric Power Consumed by the Commercial Sector in Trillion Btu
+FAST0295,HVI9PUS,Hydro,Industrial,"Conventional Hydroelectric Power Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0296,KSICBUS,Other,Industrial,Kerosene Consumed by the Industrial Sector in Trillion Btu
+FAST0297,KSRCBUS,Other,Residential,Kerosene Consumed by the Residential Sector in Trillion Btu
+FAST0298,KSRCPUS,Other,Residential,Kerosene Consumed by the Residential Sector in Thousand Barrels per Day
+FAST0299,LNIMPQA,Natural Gas,Other,Natural Gas Imports from Qatar in Billion Cubic Feet
+FAST0300,LNIMPUA,Natural Gas,Other,Natural Gas Imports from United Arab Emirates in Billion Cubic Feet
+FAST0301,LUICEUS,Other,Industrial,Lubricants Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0302,LUTCEUS,Other,Other,Lubricants CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0303,MGICBUS,Petroleum,Industrial,Motor Gasoline Consumed by the Industrial Sector in Trillion Btu
+FAST0304,MGIMPUS,Petroleum,Other,Finished Motor Gasoline Imports in Thousand Barrels per Day
+FAST0305,MMTCEUS,Petroleum,Other,"Motor Gasoline, Excluding Ethanol, CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0306,NGC5PUS,Natural Gas,Commercial,"Electricity Net Generation From Natural Gas, Commercial Sector in Million Kilowatthours"
+FAST0307,NGC9PUS,Natural Gas,Commercial,"Natural Gas Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0308,NGEIUUS,Natural Gas,Electric Power,"Average Natural Gas Price, Electric Power Sector in Dollars per Thousand Cubic Feet"
+FAST0309,NGEPPUS,Natural Gas,All Sectors,"Natural Gas Consumption for Electricity Generation, All Sectors in Billion Cubic Feet"
+FAST0310,NGIMBUS,Natural Gas,Other,Natural Gas Imports in Trillion Btu
+FAST0311,NGINSUS,Other,Industrial,Percentage of Industrial Sector Consumption for Which Price Data Are Available in Percent
+FAST0312,NGMPPUS,Natural Gas,Other,Natural Gas Marketed Production (Wet) in Billion Cubic Feet
+FAST0313,NGPRPUS,Natural Gas,Other,Natural Gas Production (Dry) in Billion Cubic Feet
+FAST0314,NGRCAUS,Natural Gas,Other,Average Cost of Residential Natural Gas in Real (1982-1984) Dollars per Million Btu
+FAST0315,NGRCSUS,Other,Residential,Percentage of Residential Sector Consumption for Which Price Data Are Available in Percent
+FAST0316,NGRCUUS,Natural Gas,Other,"Average Natural Gas Price, Delivered to Consumers, Residential in Dollars per Thousand Cubic Feet"
+FAST0317,NNICBUS,Natural Gas,Industrial,Natural Gas Consumed by the Industrial Sector (Excluding Supplemental Gaseous Fuels) in Trillion Btu
+FAST0318,NNRCBUS,Natural Gas,Residential,Natural Gas Consumed by the Residential Sector (Excluding Supplemental Gaseous Fuels) in Trillion Btu
+FAST0319,NUC9SUS,Nuclear,Commercial,"Nuclear Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0320,NXWSPUS,Natural Gas,Other,"Natural Gas Storage Activity, Withdrawals in Billion Cubic Feet"
+FAST0321,OGDRPUS,Natural Gas,Other,"Crude Oil and Natural Gas Rotary Rigs in Operation, Directional Trajectory in Number of Rigs"
+FAST0322,OGHRPUS,Natural Gas,Other,"Crude Oil and Natural Gas Rotary Rigs in Operation, Horizontal Trajectory in Number of Rigs"
+FAST0323,OGTFPUS,Natural Gas,Total,"Crude Oil, Natural Gas, and Dry Wells, Total Footage Drilled in Thousand Feet"
+FAST0324,OJEPBUS,Electricity,All Sectors,"Other Fossil Gases Consumption for Electricity Generation, All Sectors in Trillion Btu"
+FAST0325,OPEXPUS,Petroleum,Other,Other Petroleum Products Exports in Thousand Barrels per Day
+FAST0326,OTI1BUS,Electricity,Industrial,"Other Consumption for Electricity Generation, Industrial Sector in Trillion Btu"
+FAST0327,OTNFBUS,Petroleum,Other,Other Petroleum Non-Combustion Consumption in Quadrillion Btu
+FAST0328,PACCBUS,Petroleum,Commercial,Total Petroleum Consumed by the Commercial Sector in Trillion Btu
+FAST0329,PAEXPCH,Petroleum,Other,Petroleum Exports to China in Thousand Barrels per Day
+FAST0330,PAEXPIH,Petroleum,Other,Petroleum Exports to India in Thousand Barrels per Day
+FAST0331,PAGBPUS,Petroleum,Other,"Petroleum, Net Summer Capacity in Million Kilowatts"
+FAST0332,PAGLPUS,Petroleum,Other,Petroleum Processing Gain in Thousand Barrels per Day
+FAST0333,PAICBUS,Petroleum,Industrial,Total Petroleum Consumed by the Industrial Sector in Trillion Btu
+FAST0334,PAIMPAG,Petroleum,Other,Petroleum Imports From Algeria in Thousand Barrels per Day
+FAST0335,PAIMPNO,Petroleum,Other,Petroleum Imports From Norway in Thousand Barrels per Day
+FAST0336,PAIMPSA,Petroleum,Other,Petroleum Imports From Saudi Arabia in Thousand Barrels per Day
+FAST0337,PANFBUS,Petroleum,Total,Total Petroleum Non-Combustion Consumption in Quadrillion Btu
+FAST0338,PANQSUS,Petroleum,Other,Petroleum Net Imports as Share of Products Supplied in Percent
+FAST0339,PCCCBUS,Petroleum,Commercial,Petroleum Coke Consumed by the Commercial Sector in Trillion Btu
+FAST0340,PCNFPUS,Petroleum,Other,Petroleum Coke Non-Combustion Consumption in Thousand Barrels per Day
+FAST0341,PCTCPUS,Petroleum,Other,Petroleum Coke Product Supplied in Thousand Barrels per Day
+FAST0342,PFNFBUS,Other,Other,Petrochemical Feedstocks Non-Combustion Consumption in Quadrillion Btu
+FAST0343,PMACBUS,Petroleum,Transportation,Petroleum Consumed by the Transportation Sector (Excluding Biofuels) in Trillion Btu
+FAST0344,PMICBUS,Petroleum,Industrial,Petroleum Consumed by the Industrial Sector (Excluding Biofuels) in Trillion Btu
+FAST0345,PQTCBUS,Petroleum,Other,Propane Product Supplied in Trillion Btu
+FAST0346,RFECPUS,Electricity,All Sectors,"Residual Fuel Oil Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Thousand Barrels"
+FAST0347,RFEIBUS,Other,Electric Power,Residual Fuel Oil Consumed by the Electric Power Sector in Trillion Btu
+FAST0348,RFICPUS,Other,Industrial,Residual Fuel Oil Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0349,SODTBUS,Solar,Total,Small-Scale Solar Energy Consumption: Total in Trillion Btu
+FAST0350,SOI5BUS,Solar,Industrial,Utility-Scale Solar Energy Consumption for Electricity: Industrial Sector in Trillion Btu
+FAST0351,SOI5PUS,Solar,Industrial,Utility-Scale Solar Electricity Net Generation: Industrial Sector in Million Kilowatthours
+FAST0352,SOI7PUS,Solar,Industrial,Small-Scale Solar Photovoltaic Generation: Industrial Sector in Million Kilowatthours
+FAST0353,SOICBUS,Solar,Industrial,Solar Energy Consumed by the Industrial Sector in Trillion Btu
+FAST0354,SOR7BUS,Solar,Residential,Small-Scale Solar Energy Consumption for Electricity: Residential Sector in Trillion Btu
+FAST0355,SPC9SUS,Solar,Commercial,"Solar Photovoltaic Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0356,TEEXBUS,Other,Total,Total Primary Energy Exports in Trillion Btu
+FAST0357,TENFBUS,Fossil Fuels,Total,Total Fossil Fuels Non-Combustion Consumption in Quadrillion Btu
+FAST0358,TETXBUS,Other,Total,Total Primary Energy Consumed by the End-Use Sectors in Trillion Btu
+FAST0359,TMIMVUS,Other,Total,Total Merchandise Imports in Million Dollars
+FAST0360,TNACBUS,Other,Transportation,End-Use Energy Consumed by the Transportation Sector in Trillion Btu
+FAST0361,TNICBUS,Other,Industrial,End-Use Energy Consumed by the Industrial Sector in Trillion Btu
+FAST0362,TXICBUS,Other,Industrial,Total Primary Energy Consumed by the Industrial Sector in Trillion Btu
+FAST0363,VTTWPUS,Natural Gas,Other,"Crude Oil, Natural Gas, and Dry Wells Drilled, Vertical Trajectory in Number"
+FAST0364,WCDOPUS,Coal,Other,Waste Coal Supplied in Thousand Short Tons
+FAST0365,WDI5PUS,Electricity,Industrial,"Electricity Net Generation From Wood, Industrial Sector in Million Kilowatthours"
+FAST0366,WDICBUS,Biomass,Industrial,Wood Energy Consumed by the Industrial Sector in Trillion Btu
+FAST0367,WDL1BUS,Electricity,Electric Power,"Wood Consumption for Electricity Generation, Electric Power Sector in Trillion Btu"
+FAST0368,WSTCBUS,Biomass,Other,Waste Energy Consumption in Trillion Btu
+FAST0369,WYI9PUS,Wind,Industrial,"Wind Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0370,ZWCDPC3,Other,Other,"Cooling Degree-Days, East North Central in Number"
+FAST0371,ZWHDPC3,Other,Other,"Heating Degree-Days, East North Central in Number"
+FAST0372,ZWHDPC7,Other,Other,"Heating Degree-Days, West South Central in Number"
+FAST0373,B1PSPUS,Petroleum,Other,Renewable Diesel Fuel Stocks in Thousand Barrels
+FAST0374,BDIMPUS,Biofuels,Other,Biodiesel Imports in Thousand Barrels
+FAST0375,BDLCBUS,Biofuels,Other,Biodiesel Losses and Co-products in Trillion Btu
+FAST0376,BDPRMUS,Biofuels,Other,Biodiesel Production in Million Gallons
+FAST0377,BDTCEUS,Biofuels,Other,Biodiesel CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0378,BMCCBUS,Biomass,Commercial,Total Biomass Energy Consumed by the Commercial Sector in Trillion Btu
+FAST0379,BOACBUS,Biofuels,Transportation,Other Biofuels Consumed by the Transportation Sector in Trillion Btu
+FAST0380,BONIPUS,Biofuels,Other,Other Biofuels Net Imports in Thousand Barrels
+FAST0381,BOTCPUS,Biofuels,Other,Other Biofuels Consumption in Thousand Barrels
+FAST0382,BTC9SUS,Other,Commercial,"Battery Storage Commercial Sector Generating Units, Usage Factor in Percent"
+FAST0383,BTCASUS,Other,Other,"Battery Storage Generating Units, Usage Factor in Percent"
+FAST0384,BTI9PUS,Other,Industrial,"Battery Storage Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0385,CLACEUS,Coal,Transportation,Coal Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0386,CLEXBUS,Coal,Other,Coal Exports in Trillion Btu
+FAST0387,CLI4PUS,Coal,Industrial,"Coal Consumed by the Other Industrial Sector, Non-CHP in Thousand Short Tons"
+FAST0388,CLI5PUS,Coal,Industrial,"Electricity Net Generation From Coal, Industrial Sector in Million Kilowatthours"
+FAST0389,CLNIBUS,Coal,Other,Coal Net Imports in Quadrillion Btu
+FAST0390,CLPRPUS,Coal,Other,Coal Production in Thousand Short Tons
+FAST0391,CLRCEUS,Coal,Residential,Coal Residential Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0392,CLSIPUS,Coal,Industrial,"Coal Stocks, Industrial Sector, Total, End of Period in Thousand Short Tons"
+FAST0393,CLSKPUS,Coal,Industrial,"Coal Stocks, Industrial Sector, Coke Plants, End of Period in Thousand Short Tons"
+FAST0394,COPSPUS,Petroleum,Total,"Crude Oil Stocks, Total, End of Period in Million Barrels"
+FAST0395,COQIPUS,Petroleum,Other,"Crude Oil Imports, Strategic Petroleum Reserve in Thousand Barrels per Day"
+FAST0396,DFACBUS,Other,Transportation,Distillate Fuel Oil Consumed by the Transportation Sector in Trillion Btu
+FAST0397,DFCCPUS,Other,Commercial,Distillate Fuel Oil Consumed by the Commercial Sector in Thousand Barrels per Day
+FAST0398,DFRCBUS,Other,Residential,Distillate Fuel Oil Consumed by the Residential Sector in Trillion Btu
+FAST0399,DKECPUS,Electricity,All Sectors,"Distillate Fuel Oil Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Thousand Barrels"
+FAST0400,DKEIBUS,Other,Electric Power,Distillate Fuel Oil Consumed by the Electric Power Sector in Trillion Btu
+FAST0401,DKL1PUS,Electricity,Electric Power,"Distillate Fuel Oil Consumption for Electricity Generation, Electric Power Sector in Thousand Barrels"
+FAST0402,ELEXBUS,Electricity,Other,Electricity Exports in Trillion Btu
+FAST0403,EMTCBUS,Other,Other,"Fuel Ethanol, Excluding Denaturant, Consumption in Trillion Btu"
+FAST0404,ENDNPUS,Other,Other,Fuel Ethanol Denaturant in Thousand Barrels
+FAST0405,ENNIPUS,Other,Other,Fuel Ethanol Net Imports in Thousand Barrels
+FAST0406,ENPRBUS,Other,Other,Fuel Ethanol Production in Trillion Btu
+FAST0407,ESACEUS,Other,Electric Power,Transportation Share of Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0408,ESCCPUS,Electricity,Other,"Electricity Sales to Ultimate Customers, Commercial in Million Kilowatthours"
+FAST0409,ESICUUS,Electricity,Other,"Average Price of Electricity to Ultimate Customers, Industrial in Cents per Kilowatthour, Including Taxes"
+FAST0410,ESRCUUS,Electricity,Other,"Average Price of Electricity to Ultimate Customers, Residential in Cents per Kilowatthour, Including Taxes"
+FAST0411,EV2CRUS,Other,Other,Number of level 2 charging ports per location in Number
+FAST0412,EVNNPUS,Other,Other,Number of locations with networked and non-networked ports in Number
+FAST0413,EVNTPUS,Other,Other,Number of locations with networked ports only in Number
+FAST0414,FFERDUS,Fossil Fuels,Other,"Average Cost of Fossil Fuel Receipts at Electric Generating Plants in Dollars per Million Btu, Including Taxes"
+FAST0415,FFPRBUS,Fossil Fuels,Total,Total Fossil Fuels Production in Trillion Btu
+FAST0416,GEC9SUS,Geothermal,Commercial,"Geothermal Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0417,GEEGPUS,Electricity,Electric Power,"Electricity Net Generation From Geothermal, Electric Power Sector in Million Kilowatthours"
+FAST0418,HLCCBUS,Petroleum,Commercial,Propane Consumed by the Commercial Sector in Trillion Btu
+FAST0419,HLIMPUS,Other,Total,Total Hydrocarbon Gas Liquids Imports in Thousand Barrels per Day
+FAST0420,HLNFPUS,Other,Other,Hydrocarbon Gas Liquids Non-Combustion Consumption in Thousand Barrels per Day
+FAST0421,HLTCPUS,Other,Total,Total Hydrocarbon Gas Liquids Product Supplied in Thousand Barrels per Day
+FAST0422,HPC9PUS,Hydro,Commercial,"Hydroelectric Pumped Storage Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0423,HPGBPUS,Hydro,Other,"Hydroelectric Pumped Storage, Net Summer Capacity in Million Kilowatts"
+FAST0424,HPI9PUS,Hydro,Industrial,"Hydroelectric Pumped Storage Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0425,HVC9SUS,Hydro,Commercial,"Hydroelectric Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0426,HVI9SUS,Hydro,Industrial,"Hydroelectric Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0427,HVTCBUS,Hydro,Other,Hydroelectric Power Consumption/Production in Trillion Btu
+FAST0428,JFEXPUS,Petroleum,Other,Jet Fuel Exports in Thousand Barrels per Day
+FAST0429,KSICPUS,Other,Industrial,Kerosene Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0430,KSWHUUS,Other,Other,Average Refiner Price of Kerosene for Resale in Dollars per Gallon Excluding Taxes
+FAST0431,LNEXPBZ,Natural Gas,Other,Natural Gas Exports to Brazil in Billion Cubic Feet
+FAST0432,LNIMPAU,Natural Gas,Other,Natural Gas Imports from Australia in Billion Cubic Feet
+FAST0433,LOICBUS,Other,Industrial,Electrical System Energy Losses Proportioned to the Industrial Sector in Trillion Btu
+FAST0434,MGACBUS,Petroleum,Transportation,Motor Gasoline Consumed by the Transportation Sector in Trillion Btu
+FAST0435,MGCCPUS,Petroleum,Commercial,Motor Gasoline Consumed by the Commercial Sector in Thousand Barrels per Day
+FAST0436,NGACEUS,Natural Gas,Transportation,Natural Gas Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0437,NGACPUS,Natural Gas,Transportation,"Natural Gas Consumed by the Transportation Sector, Total in Billion Cubic Feet"
+FAST0438,NGC1PUS,Natural Gas,Commercial,"Natural Gas Consumption for Electricity Generation, Commercial Sector in Billion Cubic Feet"
+FAST0439,NGC3PUS,Natural Gas,Commercial,"Natural Gas Consumption for Electricity Generation and Useful Thermal Output, Commercial Sector in Billion Cubic Feet"
+FAST0440,NGI9PUS,Natural Gas,Industrial,"Natural Gas Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0441,NGICPUS,Natural Gas,Industrial,"Natural Gas Consumed by the Industrial Sector, Total in Billion Cubic Feet"
+FAST0442,NGNWPUS,Natural Gas,Other,Natural Gas Net Storage Withdrawals in Billion Cubic Feet
+FAST0443,NLPRPUS,Natural Gas,Other,Natural Gas Liquids Production in Thousand Barrels per Day
+FAST0444,NNCCBUS,Natural Gas,Commercial,Natural Gas Consumed by the Commercial Sector (Excluding Supplemental Gaseous Fuels) in Trillion Btu
+FAST0445,NTCASUS,Natural Gas,Other,"Natural Gas Gas Turbine Plants Generating Units, Capacity Factor in Percent"
+FAST0446,NTI9SUS,Natural Gas,Industrial,"Natural Gas Gas Turbine Plants Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0447,NUL9PUS,Nuclear,Electric Power,"Nuclear Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0448,OGNRPOF,Natural Gas,Other,"Crude Oil and Natural Gas Rotary Rigs in Operation, Offshore in Number of Rigs"
+FAST0449,OJEIBUS,Electricity,Electric Power,"Other Fossil Gases Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Trillion Btu"
+FAST0450,OTEIBUS,Electricity,Electric Power,"Other Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Trillion Btu"
+FAST0451,PAACPUS,Petroleum,Transportation,Total Petroleum Consumed by the Transportation Sector in Thousand Barrels per Day
+FAST0452,PAC9PUS,Petroleum,Commercial,"Petroleum Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0453,PAEIBUS,Petroleum,Electric Power,Total Petroleum Consumed by the Electric Power Sector in Trillion Btu
+FAST0454,PAEXPSK,Petroleum,Other,Petroleum Exports to South Korea in Thousand Barrels per Day
+FAST0455,PAI3PUS,Petroleum,Industrial,"Petroleum Consumption for Electricity Generation and Useful Thermal Output, Industrial Sector in Thousand Barrels"
+FAST0456,PAIMPMX,Petroleum,Other,Petroleum Imports From Mexico in Thousand Barrels per Day
+FAST0457,PAIMPNL,Petroleum,Other,Petroleum Imports From Netherlands in Thousand Barrels per Day
+FAST0458,PAIMVUS,Petroleum,Other,Petroleum Imports in Million Dollars
+FAST0459,PAL9PUS,Petroleum,Electric Power,"Petroleum Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0460,PAPRPAK,Petroleum,Other,"Crude Oil Production, Alaska in Thousand Barrels per Day"
+FAST0461,PAPSPUS,Petroleum,Other,"Petroleum Stocks, United States, End of Period in Million Barrels"
+FAST0462,PAROPUS,Petroleum,Total,Total Petroleum Refinery and Blender Net Production in Thousand Barrels per Day
+FAST0463,PCL1MUS,Petroleum,Electric Power,"Petroleum Coke Consumption for Electricity Generation, Electric Power Sector in Thousand Short Tons"
+FAST0464,PYICPUS,Other,Industrial,Propylene Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0465,PYTCPUS,Other,Other,Propylene Product Supplied in Thousand Barrels per Day
+FAST0466,REGBPUS,Renewable,Other,"Renewable Energy, Net Summer Capacity in Million Kilowatts"
+FAST0467,REICBUS,Renewable,Industrial,Total Renewable Energy Consumed by the Industrial Sector in Trillion Btu
+FAST0468,RFACEUS,Other,Transportation,Residual Fuel Oil Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0469,RFEXPUS,Other,Other,Residual Fuel Oil Exports in Thousand Barrels per Day
+FAST0470,RFIMPUS,Other,Other,Residual Fuel Oil Imports in Thousand Barrels per Day
+FAST0471,RFTCBUS,Other,Other,Residual Fuel Oil Product Supplied in Trillion Btu
+FAST0472,ROTCUUS,Other,Other,"Average Refiner Price of Residual Fuel Oil, Sulfur Content Greater Than 1 Percent, Sales to End Users in Dollars per Gallon Excluding Taxes"
+FAST0473,ROWHUUS,Other,Other,"Average Refiner Price of Residual Fuel Oil, Sulfur Content Greater Than 1 Percent, Sales for Resale in Dollars per Gallon Excluding Taxes"
+FAST0474,RQNIBUS,Petroleum,Other,"Petroleum Products, Excluding Biofuels, Net Imports in Quadrillion Btu"
+FAST0475,SNNFBUS,Other,Other,Special Naphthas Non-Combustion Consumption in Quadrillion Btu
+FAST0476,SOC5PUS,Solar,Commercial,Utility-Scale Solar Electricity Net Generation: Commercial Sector in Million Kilowatthours
+FAST0477,SORCBUS,Solar,Residential,Solar Energy Consumed by the Residential Sector in Trillion Btu
+FAST0478,SOT5BUS,Solar,Total,Utility-Scale Solar Energy Consumption: Total in Trillion Btu
+FAST0479,SOT5PUS,Solar,Total,Utility-Scale Solar Electricity Net Generation: Total in Million Kilowatthours
+FAST0480,SOT7BUS,Solar,Total,Small-Scale Solar Energy Consumption for Electricity: Total in Trillion Btu
+FAST0481,SPCASUS,Solar,Other,"Solar Photovoltaic Generating Units, Capacity Factor in Percent"
+FAST0482,TEACBUS,Other,Transportation,Total Energy Consumed by the Transportation Sector in Trillion Btu
+FAST0483,TENIVUS,Other,Other,Energy Balance in Million Dollars
+FAST0484,TERCEUS,Other,Residential,Total Energy Residential Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0485,TETCBUS,Other,Total,Primary Energy Consumption Total in Trillion Btu
+FAST0486,WDEIBUS,Electricity,Electric Power,"Wood Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Trillion Btu"
+FAST0487,WDI3BUS,Electricity,Industrial,"Wood Consumption for Electricity Generation and Useful Thermal Output, Industrial Sector in Trillion Btu"
+FAST0488,WDPRBUS,Biomass,Other,Wood Energy Production in Trillion Btu
+FAST0489,WDTCEUS,Biomass,Other,Wood CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0490,WSECBUS,Electricity,All Sectors,"Waste Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Trillion Btu"
+FAST0491,WSEGPUS,Electricity,Electric Power,"Electricity Net Generation From Waste, Electric Power Sector in Million Kilowatthours"
+FAST0492,WSI3BUS,Electricity,Industrial,"Waste Consumption for Electricity Generation and Useful Thermal Output, Industrial Sector in Trillion Btu"
+FAST0493,WSI5PUS,Electricity,Industrial,"Electricity Net Generation From Waste, Industrial Sector in Million Kilowatthours"
+FAST0494,WSI9PUS,Biomass,Industrial,"Waste Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0495,WSL1BUS,Electricity,Electric Power,"Waste Consumption for Electricity Generation, Electric Power Sector in Trillion Btu"
+FAST0496,WYCCBUS,Wind,Commercial,Wind Energy Consumed by the Commercial Sector in Trillion Btu
+FAST0497,WYGBPUS,Wind,Other,"Wind, Net Summer Capacity in Million Kilowatts"
+FAST0498,ZWCDPC1,Other,Other,"Cooling Degree-Days, New England in Number"
+FAST0499,ZWHDPC1,Other,Other,"Heating Degree-Days, New England in Number"
+FAST0500,ARNFBUS,Other,Other,Asphalt & Road Oil Non-Combustion Consumption in Quadrillion Btu
+FAST0501,BDPRBUS,Biofuels,Other,Biodiesel Production in Trillion Btu
+FAST0502,BDPSPUS,Biofuels,Other,"Biodiesel Stocks, End of Period in Thousand Barrels"
+FAST0503,BFIMBUS,Biomass,Other,Biomass Imports in Trillion Btu
+FAST0504,BMTCBUS,Biomass,Total,Total Biomass Energy Consumption in Trillion Btu
+FAST0505,BOEXPUS,Biofuels,Other,Other Biofuels Exports in Thousand Barrels
+FAST0506,BOTCMUS,Biofuels,Other,Other Biofuels Consumption in Million Gallons
+FAST0507,CCIMBUS,Coal,Other,Coal Coke Imports in Trillion Btu
+FAST0508,CCNIBUS,Coal,Other,Coal Coke Net Imports in Quadrillion Btu
+FAST0509,CLC3PUS,Coal,Commercial,"Coal Consumption for Electricity Generation and Useful Thermal Output, Commercial Sector in Thousand Short Tons"
+FAST0510,CLC4PUS,Coal,Commercial,"Coal Consumed by the Commercial Sector, Other in Thousand Short Tons"
+FAST0511,CLCCPUS,Coal,Commercial,"Coal Consumed by the Commercial Sector, Total in Thousand Short Tons"
+FAST0512,CLECPUS,Coal,All Sectors,"Coal Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Thousand Short Tons"
+FAST0513,CLETPUS,Coal,All Sectors,"Electricity Net Generation From Coal, All Sectors in Million Kilowatthours"
+FAST0514,CLEXPUS,Coal,Other,Coal Exports in Thousand Short Tons
+FAST0515,CLI9PUS,Coal,Industrial,"Coal Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0516,CLSHPUS,Coal,Commercial,"Coal Stocks, Residential and Commercial Sectors, End of Period in Thousand Short Tons"
+FAST0517,CODPUUS,Petroleum,Other,Average Crude Oil Domestic First Purchase Price in Dollars per Barrel
+FAST0518,COFMUNI,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports From Nigeria in Dollars per Barrel
+FAST0519,COFMUSA,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports From Saudi Arabia in Dollars per Barrel
+FAST0520,COIMUMX,Petroleum,Other,Average Landed Cost of Crude Oil Imports From Mexico in Dollars per Barrel
+FAST0521,COIMUVE,Petroleum,Other,Average Landed Cost of Crude Oil Imports From Venezuela in Dollars per Barrel
+FAST0522,D2WHUUS,Other,Other,Average Refiner Price of No. 2 Fuel Oil for Resale in Dollars per Gallon Excluding Taxes
+FAST0523,DFCCBUS,Other,Commercial,Distillate Fuel Oil Consumed by the Commercial Sector in Trillion Btu
+FAST0524,DFICEUS,Other,Industrial,Distillate Fuel Oil Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0525,DFTCPUS,Other,Other,Distillate Fuel Oil Product Supplied in Thousand Barrels per Day
+FAST0526,DMTCEUS,Biofuels,Other,"Distillate Fuel Oil, Excluding Biodiesel, CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0527,ELEXPUS,Electricity,Other,Electricity Exports in Million Kilowatthours
+FAST0528,ESCCBUS,Electricity,Commercial,Electricity Sales to Ultimate Customers in the Commercial Sector in Trillion Btu
+FAST0529,ESICBUS,Electricity,Industrial,Electricity Sales to Ultimate Customers in the Industrial Sector in Trillion Btu
+FAST0530,ESTCUUS,Electricity,Total,"Average Price of Electricity to Ultimate Customers, Total in Cents per Kilowatthour, Including Taxes"
+FAST0531,FFACBUS,Fossil Fuels,Transportation,Total Fossil Fuels Consumed by the Transportation Sector in Trillion Btu
+FAST0532,FFICBUS,Fossil Fuels,Industrial,Total Fossil Fuels Consumed by the Industrial Sector in Trillion Btu
+FAST0533,GEL9SUS,Geothermal,Electric Power,"Geothermal Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0534,HLCCPUS,Petroleum,Commercial,Propane Consumed by the Commercial Sector in Thousand Barrels per Day
+FAST0535,HLTCBUS,Other,Total,Total Hydrocarbon Gas Liquids Product Supplied in Trillion Btu
+FAST0536,HPEGPUS,Electricity,Electric Power,"Electricity Net Generation From Hydroelectric Pumped Storage, Electric Power Sector in Million Kilowatthours"
+FAST0537,HPL9SUS,Hydro,Electric Power,"Hydroelectric Pumped Storage Electric Power Sector Generating Units, Usage Factor in Percent"
+FAST0538,HVC9PUS,Hydro,Commercial,"Conventional Hydroelectric Power Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0539,JFACBUS,Petroleum,Transportation,Jet Fuel Consumed by the Transportation Sector in Trillion Btu
+FAST0540,JFTCEUS,Petroleum,Other,Jet Fuel CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0541,JFTCPUS,Petroleum,Other,Jet Fuel Product Supplied in Thousand Barrels per Day
+FAST0542,KSRCEUS,Other,Residential,Kerosene Residential Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0543,KSTCUUS,Other,Other,Average Refiner Price of Kerosene to End Users in Dollars per Gallon Excluding Taxes
+FAST0544,LNEXPUK,Natural Gas,Other,Natural Gas Exports to United Kingdom in Billion Cubic Feet
+FAST0545,LNIMPEY,Natural Gas,Other,Natural Gas Imports from Egypt in Billion Cubic Feet
+FAST0546,LNIMPNO,Natural Gas,Other,Natural Gas Imports from Norway in Billion Cubic Feet
+FAST0547,LNIMPTD,Natural Gas,Other,Natural Gas Imports from Trinidad and Tobago in Billion Cubic Feet
+FAST0548,LUACPUS,Other,Transportation,Lubricants Consumed by the Transportation Sector in Thousand Barrels per Day
+FAST0549,MGCCBUS,Petroleum,Commercial,Motor Gasoline Consumed by the Commercial Sector in Trillion Btu
+FAST0550,MGROPUS,Petroleum,Other,Finished Motor Gasoline Refinery and Blender Net Production in Thousand Barrels per Day
+FAST0551,MGTCAUS,Petroleum,Other,Average Cost of Motor Gasoline in Real (1982-1984) Dollars per Million Btu
+FAST0552,NGACBUS,Natural Gas,Transportation,Natural Gas Consumed by the Transportation Sector (Excluding Supplemental Gaseous Fuels) in Trillion Btu
+FAST0553,NGCCPUS,Natural Gas,Commercial,Natural Gas Consumed by the Commercial Sector in Billion Cubic Feet
+FAST0554,NGELPUS,Other,Other,NGPL Production in Billion Cubic Feet
+FAST0555,NGGBPUS,Natural Gas,Other,"Natural Gas, Net Summer Capacity in Million Kilowatts"
+FAST0556,NGI4PUS,Natural Gas,Industrial,"Natural Gas Consumed by the Other Industrial Sector, Non-CHP in Billion Cubic Feet"
+FAST0557,NGIMPUS,Natural Gas,Other,Natural Gas Imports in Billion Cubic Feet
+FAST0558,NGNIBUS,Natural Gas,Other,Natural Gas Net Imports in Quadrillion Btu
+FAST0559,NGPZPUS,Natural Gas,Transportation,"Natural Gas Consumed by the Transportation Sector, Pipelines and Distribution in Billion Cubic Feet"
+FAST0560,NGVHUUS,Natural Gas,Transportation,Average Natural Gas Transportation Sector Price in Dollars per Thousand Cubic Feet
+FAST0561,NGWPUUS,Natural Gas,Other,"Average Natural Gas Price, Wellhead in Dollars per Thousand Cubic Feet"
+FAST0562,NNCCEUS,Natural Gas,Commercial,"Natural Gas, Excluding Supplemental Gaseous Fuels, Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0563,NUC9PUS,Nuclear,Commercial,"Nuclear Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0564,NUEGPUS,Nuclear,Electric Power,"Electricity Net Generation From Nuclear Electric Power, Electric Power Sector in Million Kilowatthours"
+FAST0565,NUETBUS,Nuclear,Other,Nuclear Electric Power Consumption/Production in Trillion Btu
+FAST0566,NUETSUS,Nuclear,Other,Nuclear Share of Electricity Net Generation in Percent
+FAST0567,NXSCPUS,Natural Gas,Other,"Natural Gas Storage Activity, Net in Billion Cubic Feet"
+FAST0568,NYL9SUS,Natural Gas,Electric Power,"Natural Gas Conventional Steam Plants Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0569,OGGFPUS,Natural Gas,Total,"Natural Gas Wells, Total Footage Drilled in Thousand Feet"
+FAST0570,OGNRPUS,Natural Gas,Total,"Crude Oil and Natural Gas Rotary Rigs in Operation, Total in Number of Rigs"
+FAST0571,OGTWPUS,Natural Gas,Total,"Crude Oil, Natural Gas, and Dry Wells Drilled, Total in Number"
+FAST0572,OGVFPUS,Natural Gas,Total,"Crude Oil, Natural Gas, and Dry Wells, Vertical Trajectory, Total Footage Drilled in Thousand Feet"
+FAST0573,OJL1BUS,Electricity,Electric Power,"Other Fossil Gases Consumption for Electricity Generation, Electric Power Sector in Trillion Btu"
+FAST0574,OLEIPUS,Petroleum,Electric Power,"Other Petroleum Liquids Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Thousand Barrels"
+FAST0575,OLL1PUS,Petroleum,Electric Power,"Other Petroleum Liquids Consumption for Electricity Generation, Electric Power Sector in Thousand Barrels"
+FAST0576,OPACPUS,Other,Transportation,Other Products Consumed by the Transportation Sector in Thousand Barrels per Day
+FAST0577,OPIMPUS,Petroleum,Other,Other Petroleum Products Imports in Thousand Barrels per Day
+FAST0578,OTL1BUS,Electricity,Electric Power,"Other Consumption for Electricity Generation, Electric Power Sector in Trillion Btu"
+FAST0579,PAACBUS,Petroleum,Transportation,Total Petroleum Consumed by the Transportation Sector in Trillion Btu
+FAST0580,PAC1PUS,Petroleum,Commercial,"Petroleum Consumption for Electricity Generation, Commercial Sector in Thousand Barrels"
+FAST0581,PAEIZUS,Petroleum,Electric Power,Total Petroleum Consumed by the Electric Power Sector in Thousand Barrels per Day
+FAST0582,PAEXPSN,Petroleum,Other,Petroleum Exports to Singapore in Thousand Barrels per Day
+FAST0583,PAI9PUS,Petroleum,Industrial,"Petroleum Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0584,PAIMPKU,Petroleum,Other,Petroleum Imports From Kuwait in Thousand Barrels per Day
+FAST0585,PAIMPOP,Petroleum,Total,Petroleum Imports From Total OPEC in Thousand Barrels per Day
+FAST0586,PAIMPVI,Petroleum,Other,Petroleum Imports From U.S. Virgin Islands in Thousand Barrels per Day
+FAST0587,PAIMSPG,Petroleum,Total,Petroleum Imports From Persian Gulf as Share of Total Imports in Percent
+FAST0588,PAIQSPG,Petroleum,Other,Petroleum Imports From Persian Gulf as Share of Products Supplied in Percent
+FAST0589,PAIQSUS,Petroleum,Other,Petroleum Imports as Share of Products Supplied in Percent
+FAST0590,PANFPUS,Petroleum,Total,Total Petroleum Non-Combustion Consumption in Thousand Barrels per Day
+FAST0591,PANRPUS,Petroleum,Total,"Crude Oil Rotary Rigs in Operation, Total in Number of Rigs"
+FAST0592,PCEIZUS,Petroleum,Electric Power,Petroleum Coke Consumed by the Electric Power Sector in Thousand Barrels per Day
+FAST0593,PCEKMUS,Petroleum,Electric Power,"Petroleum Coke Stocks, Electric Power Sector, End of Period in Thousand Short Tons"
+FAST0594,PMCCEUS,Petroleum,Commercial,"Petroleum, Excluding Biofuels, Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0595,PMIMBUS,Petroleum,Total,"Total Petroleum, Excluding Biofuels, Imports in Trillion Btu"
+FAST0596,PMTCBUS,Petroleum,Other,Petroleum Consumption (Excluding Biofuels) in Trillion Btu
+FAST0597,PNPRPUS,Petroleum,Total,Total Petroleum Field Production in Thousand Barrels per Day
+FAST0598,PQIMPUS,Petroleum,Other,Propane Imports in Thousand Barrels per Day
+FAST0599,PUUCUUS,Petroleum,Other,"Unleaded Premium Gasoline, U.S. City Average Retail Price in Dollars per Gallon Including Taxes"
+FAST0600,PYICBUS,Other,Industrial,Propylene Consumed by the Industrial Sector in Trillion Btu
+FAST0601,PYROPUS,Other,Other,Propylene Refinery and Blender Net Production in Thousand Barrels per Day
+FAST0602,RACPUUS,Petroleum,Other,"Average Refiner Acquisition Cost of Crude Oil, Composite in Dollars per Barrel"
+FAST0603,REL9PUS,Renewable,Electric Power,"Renewable Energy Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0604,RFEKPUS,Other,Electric Power,"Residual Fuel Oil Stocks, Electric Power Sector, End of Period in Thousand Barrels"
+FAST0605,RFICEUS,Other,Industrial,Residual Fuel Oil Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0606,RFTCUUS,Other,Other,"Average Refiner Price of Residual Fuel Oil, Sales to End Users in Dollars per Gallon Excluding Taxes"
+FAST0607,SHC9SUS,Solar,Commercial,"Solar Thermal Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0608,SHL9SUS,Solar,Electric Power,"Solar Thermal Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0609,SOT7PUS,Solar,All Sectors,Small-Scale Solar Photovoltaic Generation: Total (All Sectors) in Million Kilowatthours
+FAST0610,SPI9SUS,Solar,Industrial,"Solar Photovoltaic Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0611,SPL9SUS,Solar,Electric Power,"Solar Photovoltaic Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0612,TEEXVUS,Other,Other,Energy Exports in Million Dollars
+FAST0613,TEICBUS,Other,Industrial,Total Energy Consumed by the Industrial Sector in Trillion Btu
+FAST0614,TETCEUS,Other,Total,Total Energy CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0615,TMEXVUS,Other,Total,Total Merchandise Exports in Million Dollars
+FAST0616,TMNIVUS,Other,Total,Total Merchandise Balance in Million Dollars
+FAST0617,TXEIBUS,Other,Electric Power,Total Primary Energy Consumed by the Electric Power Sector in Trillion Btu
+FAST0618,WDECBUS,Electricity,All Sectors,"Wood Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Trillion Btu"
+FAST0619,WSC9PUS,Biomass,Commercial,"Waste Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0620,ZWCDPC6,Other,Other,"Cooling Degree-Days, East South Central in Number"
+FAST0621,AVTCBUS,Petroleum,Other,Aviation Gasoline Product Supplied in Trillion Btu
+FAST0622,AVTCUUS,Petroleum,Other,Average Refiner Price of Finished Aviation Gasoline to End Users in Dollars per Gallon Excluding Taxes
+FAST0623,B1PRBUS,Petroleum,Other,Renewable Diesel Fuel Production in Trillion Btu
+FAST0624,B1TCMUS,Petroleum,Other,Renewable Diesel Fuel Consumption in Million Gallons
+FAST0625,B1TCPUS,Petroleum,Other,Renewable Diesel Fuel Consumption in Thousand Barrels
+FAST0626,BDTCBUS,Biofuels,Other,Biodiesel Consumption in Trillion Btu
+FAST0627,BMCCEUS,Biomass,Commercial,Biomass Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0628,BMI9SUS,Biomass,Industrial,"Biomass Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0629,BMPRBUS,Biomass,Total,Total Biomass Energy Production in Trillion Btu
+FAST0630,BTC9PUS,Other,Commercial,"Battery Storage Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0631,CCEXBUS,Coal,Other,Coal Coke Exports in Trillion Btu
+FAST0632,CCNIEUS,Coal,Other,Coal Coke Net Imports CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0633,CLC5PUS,Coal,Commercial,"Electricity Net Generation From Coal, Commercial Sector in Million Kilowatthours"
+FAST0634,CLEIPUS,Coal,Electric Power,"Coal Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Thousand Short Tons"
+FAST0635,CLEKPUS,Coal,Electric Power,"Coal Stocks, Electric Power Sector, End of Period in Thousand Short Tons"
+FAST0636,CLI1PUS,Coal,Industrial,"Coal Consumption for Electricity Generation, Industrial Sector in Thousand Short Tons"
+FAST0637,CLI3PUS,Coal,Industrial,"Coal Consumption for Electricity Generation and Useful Thermal Output, Industrial Sector in Thousand Short Tons"
+FAST0638,CLICPUS,Coal,Industrial,"Coal Consumed by the Industrial Sector, Total in Thousand Short Tons"
+FAST0639,CLL9SUS,Coal,Electric Power,"Coal Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0640,CLRCBUS,Coal,Residential,Coal Consumed by the Residential Sector in Trillion Btu
+FAST0641,COFMUPG,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports From Persian Gulf Nations in Dollars per Barrel
+FAST0642,COIMUNT,Petroleum,Other,Average Landed Cost of Crude Oil Imports From All Non-OPEC Countries in Dollars per Barrel
+FAST0643,CYL9SUS,Natural Gas,Electric Power,"Natural Gas Combined Cycle Plants Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0644,DFICPUS,Other,Industrial,Distillate Fuel Oil Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0645,DHTWPUS,Other,Other,"Wells Drilled, Dry in Number"
+FAST0646,DKEIEUS,Petroleum,Electric Power,"Distillate Fuel, Including Kerosene-Type Jet Fuel, Oil Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0647,ELDUPUS,Electricity,Other,Electricity Direct Use in Million Kilowatthours
+FAST0648,EMLCBUS,Other,Other,"Fuel Ethanol, Excluding Denaturant, Losses and Co-products in Trillion Btu"
+FAST0649,EMTCEUS,Other,Other,"Fuel Ethanol, Excluding Denaturant, CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0650,ENTCPUS,Other,Other,Fuel Ethanol Consumption in Thousand Barrels
+FAST0651,ESICEUS,Other,Electric Power,Industrial Share of Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0652,ESRCEUS,Other,Electric Power,Residential Share of Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0653,ESVHPUS,Other,Other,Electric Vehicle Use in Million Kilowatthours
+FAST0654,FFEIBUS,Fossil Fuels,Electric Power,Total Fossil Fuels Consumed by the Electric Power Sector in Trillion Btu
+FAST0655,FFRCBUS,Fossil Fuels,Residential,Total Fossil Fuels Consumed by the Residential Sector in Trillion Btu
+FAST0656,GEICBUS,Geothermal,Industrial,Geothermal Energy Consumed by the Industrial Sector in Trillion Btu
+FAST0657,HLCCEUS,Other,Commercial,HGL Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0658,HLTCEUS,Other,Other,Hydrocarbon Gas Liquids CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0659,HRTWPUS,Natural Gas,Other,"Crude Oil, Natural Gas, and Dry Wells Drilled, Horizontal and Directional Trajectory in Number"
+FAST0660,HVGBPUS,Hydro,Other,"Conventional Hydroelectric Power, Net Summer Capacity in Million Kilowatts"
+FAST0661,HVL9PUS,Hydro,Electric Power,"Conventional Hydroelectric Power Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0662,JFTCBUS,Petroleum,Other,Jet Fuel Product Supplied in Trillion Btu
+FAST0663,KSCCEUS,Other,Commercial,Kerosene Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0664,LNEXPOT,Natural Gas,Other,Natural Gas Exports to Other Countries in Billion Cubic Feet
+FAST0665,LUNFPUS,Other,Other,Lubricants Non-Combustion Consumption in Thousand Barrels per Day
+FAST0666,MGACPUS,Petroleum,Transportation,Motor Gasoline Consumed by the Transportation Sector in Thousand Barrels per Day
+FAST0667,MGTCBUS,Petroleum,Other,Motor Gasoline Product Supplied in Trillion Btu
+FAST0668,NGGWPUS,Natural Gas,Other,Natural Gas Gross Withdrawals in Billion Cubic Feet
+FAST0669,NGINPUS,Natural Gas,Industrial,"Natural Gas Consumed by the Other Industrial Sector, Total in Billion Cubic Feet"
+FAST0670,NGINUUS,Natural Gas,Other,"Average Natural Gas Price, Delivered to Consumers, Industrial in Dollars per Thousand Cubic Feet"
+FAST0671,NGTWPUS,Natural Gas,Other,"Wells Drilled, Natural Gas in Number"
+FAST0672,NGWCCUS,Other,Other,"Change in Working Gas From Same Period Previous Year, Percent in Percent"
+FAST0673,NLRIPUS,Natural Gas,Other,Natural Gas Liquids Refinery and Blender Net Inputs in Thousand Barrels per Day
+FAST0674,NNEIBUS,Natural Gas,Electric Power,Natural Gas Consumed by the Electric Power Sector (Excluding Supplemental Gaseous Fuels) in Trillion Btu
+FAST0675,NUCASUS,Nuclear,Other,"Nuclear Generating Units, Capacity Factor in Percent"
+FAST0676,NUEGBUS,Nuclear,Electric Power,Nuclear Electric Power Consumed by the Electric Power Sector in Trillion Btu
+FAST0677,NUGBPUS,Nuclear,Other,"Nuclear Generating Units, Net Summer Capacity, End of Period in Million Kilowatts"
+FAST0678,NUI9PUS,Nuclear,Industrial,"Nuclear Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0679,NYI9SUS,Natural Gas,Industrial,"Natural Gas Conventional Steam Plants Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0680,OJEGPUS,Electricity,Electric Power,"Electricity Net Generation From Other Fossil Gases, Electric Power Sector in Million Kilowatthours"
+FAST0681,OPICPUS,Petroleum,Industrial,Other Petroleum Products Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0682,OPPSPUS,Other,Other,Other Products Stocks in Million Barrels
+FAST0683,OPTCEUS,Petroleum,Other,Other Petroleum Products CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0684,OPTCPUS,Other,Other,Other Products Supplied in Thousand Barrels per Day
+FAST0685,PAAJPUS,Petroleum,Other,Petroleum Adjustments in Thousand Barrels per Day
+FAST0686,PAERDUS,Petroleum,Total,"Average Cost of Total Petroleum Receipts at Electric Generating Plants in Dollars per Million Btu, Including Taxes"
+FAST0687,PAEXPJA,Petroleum,Other,Petroleum Exports to Japan in Thousand Barrels per Day
+FAST0688,PAEXPOT,Petroleum,Other,Petroleum Exports to Other Countries in Thousand Barrels per Day
+FAST0689,PAI9SUS,Petroleum,Industrial,"Petroleum Industrial Sector Generating Units, Capacity Factor in Percent"
+FAST0690,PAIMPIQ,Petroleum,Other,Petroleum Imports From Iraq in Thousand Barrels per Day
+FAST0691,PAIMPRU,Petroleum,Other,Petroleum Imports From Russia in Thousand Barrels per Day
+FAST0692,PANIVUS,Petroleum,Other,Petroleum Balance in Million Dollars
+FAST0693,PAPRBUS,Petroleum,Other,Crude Oil Production in Trillion Btu
+FAST0694,PAPRP48,Petroleum,Other,"Crude Oil Production, 48 States in Thousand Barrels per Day"
+FAST0695,PAPRPUS,Petroleum,Total,"Crude Oil Production, Total in Thousand Barrels per Day"
+FAST0696,PARCBUS,Petroleum,Residential,Total Petroleum Consumed by the Residential Sector in Trillion Btu
+FAST0697,PARCEUS,Petroleum,Residential,Petroleum Residential Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0698,PCCCPUS,Petroleum,Commercial,Petroleum Coke Consumed by the Commercial Sector in Thousand Barrels per Day
+FAST0699,PCEIBUS,Petroleum,Electric Power,Petroleum Coke Consumed by the Electric Power Sector in Trillion Btu
+FAST0700,PCICPUS,Petroleum,Industrial,Petroleum Coke Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0701,PMNIBUS,Petroleum,Total,"Total Petroleum, Excluding Biofuels, Net Imports in Quadrillion Btu"
+FAST0702,PQICPUS,Petroleum,Industrial,Propane Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0703,PQROPUS,Petroleum,Other,Propane Refinery and Blender Net Production in Thousand Barrels per Day
+FAST0704,PRWHUUS,Petroleum,Other,Average Refiner Price of Propane (Consumer Grade) for Resale in Dollars per Gallon Excluding Taxes
+FAST0705,PZIMPUS,Petroleum,Other,Propane/Propylene Imports in Thousand Barrels per Day
+FAST0706,PZTCPUS,Petroleum,Other,Propane/Propylene Product Supplied in Thousand Barrels per Day
+FAST0707,REEIBUS,Renewable,Electric Power,Total Renewable Energy Consumed by the Electric Power Sector in Trillion Btu
+FAST0708,REPRBUS,Renewable,Total,Total Renewable Energy Production in Trillion Btu
+FAST0709,RETCBUS,Renewable,Total,Total Renewable Energy Consumption in Trillion Btu
+FAST0710,RFEIPUS,Electricity,Electric Power,"Residual Fuel Oil Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Thousand Barrels"
+FAST0711,RFEIZUS,Other,Electric Power,Residual Fuel Oil Consumed by the Electric Power Sector in Thousand Barrels per Day
+FAST0712,RFROPUS,Other,Other,Residual Fuel Oil Refinery and Blender Net Production in Thousand Barrels per Day
+FAST0713,RLUCUUS,Petroleum,Other,"Leaded Regular Gasoline, U.S. City Average Retail Price in Dollars per Gallon Including Taxes"
+FAST0714,RMRTUUS,Petroleum,Other,"Regular Motor Gasoline, All Areas, Average Retail Price in Dollars per Gallon Including Taxes"
+FAST0715,RUUCUUS,Petroleum,Other,"Unleaded Regular Gasoline, U.S. City Average Retail Price in Dollars per Gallon Including Taxes"
+FAST0716,SNNFPUS,Other,Other,Special Naphthas Non-Combustion Consumption in Thousand Barrels per Day
+FAST0717,SOGBPUS,Solar,Other,"Solar, Net Summer Capacity in Million Kilowatts"
+FAST0718,SOR7PUS,Solar,Residential,Small-Scale Solar Photovoltaic Generation: Residential Sector in Million Kilowatthours
+FAST0719,SOTCBUS,Solar,Other,Solar/PV Energy Consumption/Production in Trillion Btu
+FAST0720,SOTEPUS,Solar,Other,Solar Electricity Net Generation in Million Kilowatthours
+FAST0721,TECCBUS,Other,Commercial,Total Energy Consumed by the Commercial Sector in Trillion Btu
+FAST0722,TERCBUS,Other,Residential,Total Energy Consumed by the Residential Sector in Trillion Btu
+FAST0723,TXEIEUS,Other,Electric Power,Total Energy Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0724,WDCCBUS,Biomass,Commercial,Wood Energy Consumed by the Commercial Sector in Trillion Btu
+FAST0725,WSC1BUS,Electricity,Commercial,"Waste Consumption for Electricity Generation, Commercial Sector in Trillion Btu"
+FAST0726,WSEPBUS,Electricity,All Sectors,"Waste Consumption for Electricity Generation, All Sectors in Trillion Btu"
+FAST0727,WSETPUS,Electricity,All Sectors,"Electricity Net Generation From Waste, All Sectors in Million Kilowatthours"
+FAST0728,WSICBUS,Biomass,Industrial,Waste Energy Consumed by the Industrial Sector in Trillion Btu
+FAST0729,ZWCDPC7,Other,Other,"Cooling Degree-Days, West South Central in Number"
+FAST0730,ZWCDPC9,Other,Other,"Cooling Degree-Days, Pacific in Number"
+FAST0731,ZWHDPC2,Other,Other,"Heating Degree-Days, Middle Atlantic in Number"
+FAST0732,ZWHDPC6,Other,Other,"Heating Degree-Days, East South Central in Number"
+FAST0733,AVWHUUS,Petroleum,Other,Average Refiner Price of Finished Aviation Gasoline for Resale in Dollars per Gallon Excluding Taxes
+FAST0734,B1ACBUS,Petroleum,Transportation,Renewable Diesel Fuel Consumed by the Transportation Sector in Trillion Btu
+FAST0735,B1FDBUS,Petroleum,Other,Renewable Diesel Fuel Feedstock in Trillion Btu
+FAST0736,BDPRPUS,Biofuels,Other,Biodiesel Production in Thousand Barrels
+FAST0737,BMCASUS,Biomass,Other,"Biomass Generating Units, Capacity Factor in Percent"
+FAST0738,BMEIEUS,Biomass,Electric Power,Biomass Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0739,BOPRMUS,Biofuels,Other,Other Biofuels Production in Million Gallons
+FAST0740,BOSCPUS,Biofuels,Other,Other Biofuels Stock Change in Thousand Barrels
+FAST0741,BTGBPUS,Other,Other,"Battery Storage, Net Summer Capacity in Million Kilowatts"
+FAST0742,BTI9SUS,Other,Industrial,"Battery Storage Industrial Sector Generating Units, Usage Factor in Percent"
+FAST0743,CLC1PUS,Coal,Commercial,"Coal Consumption for Electricity Generation, Commercial Sector in Thousand Short Tons"
+FAST0744,CLCCEUS,Coal,Commercial,Coal Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0745,CLEGPUS,Coal,Electric Power,"Electricity Net Generation From Coal, Electric Power Sector in Million Kilowatthours"
+FAST0746,CLNFPUS,Coal,Other,Coal Non-Combustion Consumption in Thousand Short Tons
+FAST0747,CLTCPUS,Coal,Total,"Coal Consumption, Total in Thousand Short Tons"
+FAST0748,COEXPUS,Petroleum,Other,Crude Oil Exports in Thousand Barrels per Day
+FAST0749,COFMUAQ,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports From Angola in Dollars per Barrel
+FAST0750,COFMUOP,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports From All OPEC Countries in Dollars per Barrel
+FAST0751,COFMUUK,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports From United Kingdom in Dollars per Barrel
+FAST0752,COIMUCN,Petroleum,Other,Average Landed Cost of Crude Oil Imports From Canada in Dollars per Barrel
+FAST0753,COIMUPG,Petroleum,Other,Average Landed Cost of Crude Oil Imports From Persian Gulf Nations in Dollars per Barrel
+FAST0754,CORIPUS,Petroleum,Other,Crude Oil Refinery and Blender Net Input in Thousand Barrels per Day
+FAST0755,COSXPUS,Petroleum,Other,"Crude Oil Stocks, Non-Strategic Petroleum Reserve, End of Period in Million Barrels"
+FAST0756,D2TCUUS,Other,Other,Average Refiner Price of No. 2 Fuel Oil to End Users in Dollars per Gallon Excluding Taxes
+FAST0757,DFEKPUS,Other,Electric Power,"Distillate Fuel Oil Stocks, Electric Power Sector, End of Period in Thousand Barrels"
+FAST0758,DKERDUS,Other,Other,"Average Cost of Distillate Fuel Receipts at Electric Generating Plants in Dollars per Million Btu, Including Taxes"
+FAST0759,DMACEUS,Biofuels,Transportation,"Distillate Fuel Oil, Excluding Biodiesel, Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0760,ELIMPUS,Electricity,Other,Electricity Imports in Million Kilowatthours
+FAST0761,EMACBUS,Other,Transportation,"Fuel Ethanol, Excluding Denaturant, Consumed by the Transportation Sector in Trillion Btu"
+FAST0762,ENPSPUS,Other,Other,"Fuel Ethanol Stocks, End of Period in Thousand Barrels"
+FAST0763,ESOTUUS,Electricity,Other,"Average Price of Electricity to Ultimate Customers, Other in Cents per Kilowatthour, Including Taxes"
+FAST0764,EVDCRUS,Other,Other,Number of DC fast charging ports per location in Number
+FAST0765,EVPUPUS,Other,Other,Number of locations with public ports only in Number
+FAST0766,FFCCBUS,Fossil Fuels,Commercial,Total Fossil Fuels Consumed by the Commercial Sector in Trillion Btu
+FAST0767,FFTCBUS,Fossil Fuels,Total,Total Fossil Fuels Consumption in Trillion Btu
+FAST0768,GECASUS,Geothermal,Other,"Geothermal Generating Units, Capacity Factor in Percent"
+FAST0769,GECCBUS,Geothermal,Commercial,Geothermal Energy Consumed by the Commercial Sector in Trillion Btu
+FAST0770,GERCBUS,Geothermal,Residential,Geothermal Energy Consumed by the Residential Sector in Trillion Btu
+FAST0771,HLNFBUS,Other,Other,Hydrocarbon Gas Liquids Non-Combustion Consumption in Quadrillion Btu
+FAST0772,HLRCPUS,Petroleum,Residential,Propane Consumed by the Residential Sector in Thousand Barrels per Day
+FAST0773,HVEGBUS,Hydro,Electric Power,Conventional Hydroelectric Power Consumed by the Electric Power Sector in Trillion Btu
+FAST0774,HVEGPUS,Electricity,Electric Power,"Electricity Net Generation From Conventional Hydroelectric Power, Electric Power Sector in Million Kilowatthours"
+FAST0775,HVFFBUS,Fossil Fuels,Other,"Conventional Hydro Energy Consumption, Fossil Fuel Equivalent in Trillion Btu"
+FAST0776,HVICBUS,Hydro,Industrial,Conventional Hydroelectric Power Consumed by the Industrial Sector in Trillion Btu
+FAST0777,HVL9SUS,Hydro,Electric Power,"Hydroelectric Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0778,JFIMPUS,Petroleum,Other,Jet Fuel Imports in Thousand Barrels per Day
+FAST0779,JKWHUUS,Petroleum,Other,Average Refiner Price of Kerosene-Type Jet Fuel for Resale in Dollars per Gallon Excluding Taxes
+FAST0780,KSTCBUS,Other,Other,Kerosene Product Supplied in Trillion Btu
+FAST0781,LNEXPCE,Natural Gas,Other,Natural Gas Exports to Chile in Billion Cubic Feet
+FAST0782,LNEXPFR,Natural Gas,Other,Natural Gas Exports to France in Billion Cubic Feet
+FAST0783,LNEXPTU,Natural Gas,Other,Natural Gas Exports to Turkey in Billion Cubic Feet
+FAST0784,LOACBUS,Other,Transportation,Electrical System Energy Losses Proportioned to the Transportation Sector in Trillion Btu
+FAST0785,LUNFBUS,Other,Other,Lubricants Non-Combustion Consumption in Quadrillion Btu
+FAST0786,LUTCBUS,Other,Other,Lubricants Product Supplied in Trillion Btu
+FAST0787,MGEXPUS,Petroleum,Other,Finished Motor Gasoline Exports in Thousand Barrels per Day
+FAST0788,MGTCOUS,Petroleum,Other,Average Cost of Motor Gasoline in Real (1982-1984) Dollars per Gallon
+FAST0789,MGTCUUS,Petroleum,Other,Average Refiner Price of Finished Motor Gasoline to End Users in Dollars per Gallon Excluding Taxes
+FAST0790,MTPSPUS,Petroleum,Other,"Motor Gasoline Stocks (Including Blending Components and Gasohol), End of Period in Million Barrels"
+FAST0791,NGCCUUS,Natural Gas,Other,"Average Natural Gas Price, Delivered to Consumers, Commercial in Dollars per Thousand Cubic Feet"
+FAST0792,NGCGUUS,Natural Gas,Other,"Average Natural Gas Price, Citygate in Dollars per Thousand Cubic Feet"
+FAST0793,NGEXPMX,Natural Gas,Other,Natural Gas Exports to Mexico in Billion Cubic Feet
+FAST0794,NGI3PUS,Natural Gas,Industrial,"Natural Gas Consumption for Electricity Generation and Useful Thermal Output, Industrial Sector in Billion Cubic Feet"
+FAST0795,NGLPPUS,Natural Gas,Industrial,"Natural Gas Consumed by the Industrial Sector, Lease and Plant Fuel in Billion Cubic Feet"
+FAST0796,NGNIPUS,Natural Gas,Other,Natural Gas Net Imports in Billion Cubic Feet
+FAST0797,NGRCOUS,Natural Gas,Other,Average Cost of Residential Natural Gas in Real (1982-1984) Dollars per Thousand Cubic Feet
+FAST0798,NNEIEUS,Natural Gas,Electric Power,Natural Gas Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0799,NUETPUS,Nuclear,All Sectors,"Electricity Net Generation From Nuclear Electric Power, All Sectors in Million Kilowatthours"
+FAST0800,OJECBUS,Electricity,All Sectors,"Other Fossil Gases Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Trillion Btu"
+FAST0801,OLEKPUS,Petroleum,Electric Power,"Other Petroleum Liquids Stocks, Electric Power Sector, End of Period in Thousand Barrels"
+FAST0802,OLEPPUS,Petroleum,All Sectors,"Other Petroleum Liquids Consumption for Electricity Generation, All Sectors in Thousand Barrels"
+FAST0803,OPICEUS,Petroleum,Industrial,Other Petroleum Products Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0804,OPROPUS,Petroleum,Other,Other Petroleum Products Refinery and Blender Net Production in Thousand Barrels per Day
+FAST0805,OPTCBUS,Other,Other,Other Products Supplied in Trillion Btu
+FAST0806,OTEPBUS,Electricity,All Sectors,"Other Consumption for Electricity Generation, All Sectors in Trillion Btu"
+FAST0807,PAECPUS,Petroleum,All Sectors,"Total Petroleum Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Thousand Barrels"
+FAST0808,PAETPUS,Petroleum,All Sectors,"Electricity Net Generation From Petroleum, All Sectors in Million Kilowatthours"
+FAST0809,PAEXPBZ,Petroleum,Other,Petroleum Exports to Brazil in Thousand Barrels per Day
+FAST0810,PAEXPUK,Petroleum,Other,Petroleum Exports to United Kingdom in Thousand Barrels per Day
+FAST0811,PAIMPCL,Petroleum,Other,Petroleum Imports From Colombia in Thousand Barrels per Day
+FAST0812,PAIMPOT,Petroleum,Other,Petroleum Imports From Other Non-OPEC in Thousand Barrels per Day
+FAST0813,PAIMPPG,Petroleum,Other,Petroleum Imports From Persian Gulf in Thousand Barrels per Day
+FAST0814,PAIMPUS,Petroleum,Total,Total Petroleum Imports in Thousand Barrels per Day
+FAST0815,PAIMSOP,Petroleum,Total,Petroleum Imports From OPEC as Share of Total Imports in Percent
+FAST0816,PAIQSOP,Petroleum,Other,Petroleum Imports From OPEC as Share of Products Supplied in Percent
+FAST0817,PAL1PUS,Petroleum,Electric Power,"Total Petroleum Consumption for Electricity Generation, Electric Power Sector in Thousand Barrels"
+FAST0818,PARIPUS,Petroleum,Total,Total Petroleum Refinery and Blender Net Inputs in Thousand Barrels per Day
+FAST0819,PCECMUS,Petroleum,All Sectors,"Petroleum Coke Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Thousand Short Tons"
+FAST0820,PCEPMUS,Petroleum,All Sectors,"Petroleum Coke Consumption for Electricity Generation, All Sectors in Thousand Short Tons"
+FAST0821,PMACEUS,Petroleum,Transportation,"Petroleum, Excluding Biofuels, Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0822,PQPSPUS,Petroleum,Other,Propane Stocks in Million Barrels
+FAST0823,PYIMPUS,Other,Other,Propylene Imports in Thousand Barrels per Day
+FAST0824,PYTCBUS,Other,Other,Propylene Product Supplied in Trillion Btu
+FAST0825,PZROPUS,Petroleum,Other,Propane/Propylene Refinery and Blender Net Production in Thousand Barrels per Day
+FAST0826,REFFBUS,Renewable,Other,"Renewable Energy Consumption, Fossil Fuel Equivalent in Trillion Btu"
+FAST0827,REI9PUS,Renewable,Industrial,"Renewable Energy Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0828,REPFBUS,Renewable,Other,"Renewable Energy Production, Fossil Fuel Equivalent in Trillion Btu"
+FAST0829,RFEIEUS,Other,Electric Power,Residual Fuel Oil Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0830,RFERDUS,Other,Other,"Average Cost of Residual Fuel Receipts at Electric Generating Plants in Dollars per Million Btu, Including Taxes"
+FAST0831,RFICBUS,Other,Industrial,Residual Fuel Oil Consumed by the Industrial Sector in Trillion Btu
+FAST0832,RYPRPUS,Biofuels,Other,Biofuels Plant Net Production in Thousand Barrels per Day
+FAST0833,SHCASUS,Solar,Other,"Solar Thermal Generating Units, Capacity Factor in Percent"
+FAST0834,SOC9PUS,Solar,Commercial,"Solar Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0835,SOFFBUS,Solar,Other,"Solar Energy Consumption, Fossil Fuel Equivalent in Trillion Btu"
+FAST0836,SOI7BUS,Solar,Industrial,Small-Scale Solar Energy Consumption for Electricity: Industrial Sector in Trillion Btu
+FAST0837,SOI9PUS,Solar,Industrial,"Solar Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0838,SOL9PUS,Solar,Electric Power,"Solar Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0839,SOT8BUS,Solar,Total,Small-Scale Solar Energy Consumption for Heat: Total in Trillion Btu
+FAST0840,TENFSUS,Fossil Fuels,Total,Total Fossil Fuels Non-Combustion Consumption Percent of Total Energy Consumption in Percent
+FAST0841,TENIBUS,Other,Total,Total Primary Energy Net Imports in Trillion Btu
+FAST0842,TFPRBUS,Fossil Fuels,Total,"Total Energy Production, Fossil Fuel Equivalent in Trillion Btu"
+FAST0843,TFTCBUS,Fossil Fuels,Total,"Total Energy Consumption, Fossil Fuel Equivalent in Trillion Btu"
+FAST0844,TXACBUS,Other,Transportation,Total Primary Energy Consumed by the Transportation Sector in Trillion Btu
+FAST0845,TXCCBUS,Other,Commercial,Total Primary Energy Consumed by the Commercial Sector in Trillion Btu
+FAST0846,WDI9PUS,Biomass,Industrial,"Wood Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0847,WDTCBUS,Biomass,Other,Wood Energy Consumption in Trillion Btu
+FAST0848,WSC3BUS,Electricity,Commercial,"Waste Consumption for Electricity Generation and Useful Thermal Output, Commercial Sector in Trillion Btu"
+FAST0849,WYC9PUS,Wind,Commercial,"Wind Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0850,WYL9PUS,Wind,Electric Power,"Wind Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0851,WYL9SUS,Wind,Electric Power,"Wind Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0852,ZWCDPC5,Other,Other,"Cooling Degree-Days, South Atlantic in Number"
+FAST0853,ZWCDPC8,Other,Other,"Cooling Degree-Days, Mountain in Number"
+FAST0854,ZWCDPUS,Other,Other,"Cooling Degree-Days, United States in Number"
+FAST0855,ZWHDPC4,Other,Other,"Heating Degree-Days, West North Central in Number"
+FAST0856,ZWHDPC9,Other,Other,"Heating Degree-Days, Pacific in Number"
+FAST0857,AVACEUS,Petroleum,Transportation,Aviation Gasoline Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0858,AVACPUS,Petroleum,Transportation,Aviation Gasoline Consumed by the Transportation Sector in Thousand Barrels per Day
+FAST0859,B1PRPUS,Petroleum,Other,Renewable Diesel Fuel Production in Thousand Barrels
+FAST0860,B1SCPUS,Petroleum,Other,Renewable Diesel Fuel Stock Change in Thousand Barrels
+FAST0861,BMACBUS,Biomass,Transportation,Total Biomass Energy Consumed by the Transportation Sector in Trillion Btu
+FAST0862,BMEIBUS,Biomass,Electric Power,Total Biomass Energy Consumed by the Electric Power Sector in Trillion Btu
+FAST0863,BMICBUS,Biomass,Industrial,Total Biomass Energy Consumed by the Industrial Sector in Trillion Btu
+FAST0864,BMRCEUS,Biomass,Residential,Biomass Residential Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0865,BOFDBUS,Biofuels,Other,Other Biofuels Feedstock in Trillion Btu
+FAST0866,BOPRPUS,Biofuels,Other,Other Biofuels Production in Thousand Barrels
+FAST0867,BOPSPUS,Biofuels,Other,Other Biofuels Stocks in Thousand Barrels
+FAST0868,CLKCPUS,Coal,Industrial,"Coal Consumed by the Industrial Sector, Coke Plants in Thousand Short Tons"
+FAST0869,CLTCBUS,Coal,Other,Coal Consumption in Trillion Btu
+FAST0870,COEXBUS,Petroleum,Other,Crude Oil Exports in Trillion Btu
+FAST0871,COFMUMX,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports From Mexico in Dollars per Barrel
+FAST0872,COFMUVE,Petroleum,Other,Average Free on Board Cost of Crude Oil Imports From Venezuela in Dollars per Barrel
+FAST0873,COIMUCL,Petroleum,Other,Average Landed Cost of Crude Oil Imports From Colombia in Dollars per Barrel
+FAST0874,COIMUNI,Petroleum,Other,Average Landed Cost of Crude Oil Imports From Nigeria in Dollars per Barrel
+FAST0875,D2RCOUS,Other,Other,Average Cost of Residential Heating Oil in Real (1982-1984) Dollars per Gallon
+FAST0876,DKEIPUS,Electricity,Electric Power,"Distillate Fuel Oil Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Thousand Barrels"
+FAST0877,DKEIZUS,Other,Electric Power,Distillate Fuel Oil Consumed by the Electric Power Sector in Thousand Barrels per Day
+FAST0878,DSTCUUS,Petroleum,Other,Average Refiner Price of No. 2 Diesel Fuel to End Users in Dollars per Gallon Excluding Taxes
+FAST0879,ELC9PUS,Other,Commercial,"Total Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0880,ELETPUS,Electricity,All Sectors,"Electricity Net Generation Total (including from sources not shown), All Sectors in Million Kilowatthours"
+FAST0881,ELI5PUS,Electricity,Industrial,"Electricity Net Generation Total (including from sources not shown), Industrial Sector in Million Kilowatthours"
+FAST0882,EMCCBUS,Other,Commercial,"Fuel Ethanol, Excluding Denaturant, Consumed by the Commercial Sector in Trillion Btu"
+FAST0883,EMICBUS,Other,Industrial,"Fuel Ethanol, Excluding Denaturant, Consumed by the Industrial Sector in Trillion Btu"
+FAST0884,ENPRMUS,Other,Other,Fuel Ethanol Production in Million Gallons
+FAST0885,ENSCPUS,Other,Other,Fuel Ethanol Stock Change in Thousand Barrels
+FAST0886,ENTCMUS,Other,Other,Fuel Ethanol Consumption in Million Gallons
+FAST0887,ESACPUS,Electricity,Other,"Electricity Sales to Ultimate Customers, Transportation in Million Kilowatthours"
+FAST0888,ESICPUS,Electricity,Other,"Electricity Sales to Ultimate Customers, Industrial in Million Kilowatthours"
+FAST0889,ESRCAUS,Electricity,Other,Average Cost of Residential Electricity in Real (1982-1984) Dollars per Million Btu
+FAST0890,FFC9PUS,Fossil Fuels,Commercial,"Fossil Fuels Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0891,FFI9PUS,Fossil Fuels,Industrial,"Fossil Fuels Industrial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0892,GEC9PUS,Geothermal,Commercial,"Geothermal Commercial Sector, Net Summer Capacity in Million Kilowatts"
+FAST0893,GEEGBUS,Geothermal,Electric Power,Geothermal Energy Consumed by the Electric Power Sector in Trillion Btu
+FAST0894,GEEIEUS,Geothermal,Electric Power,Geothermal Energy Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0895,GEETPUS,Electricity,All Sectors,"Electricity Net Generation From Geothermal, All Sectors in Million Kilowatthours"
+FAST0896,GEL9PUS,Geothermal,Electric Power,"Geothermal Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0897,GETCBUS,Geothermal,Other,Geothermal Energy Consumption/Production in Trillion Btu
+FAST0898,HLACPUS,Petroleum,Transportation,Propane Consumed by the Transportation Sector in Thousand Barrels per Day
+FAST0899,HLICPUS,Other,Industrial,Total Hydrocarbon Gas Liquids Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0900,HLPSPUS,Other,Total,Total Hydrocarbon Gas Liquids Stocks in Million Barrels
+FAST0901,HPCASUS,Hydro,Other,"Hydroelectric Pumped Storage Generating Units, Usage Factor in Percent"
+FAST0902,HVETPUS,Electricity,All Sectors,"Electricity Net Generation From Conventional Hydroelectric Power, All Sectors in Million Kilowatthours"
+FAST0903,HVI5PUS,Electricity,Industrial,"Electricity Net Generation From Hydroelectric Power, Industrial Sector in Million Kilowatthours"
+FAST0904,KSCCPUS,Other,Commercial,Kerosene Consumed by the Commercial Sector in Thousand Barrels per Day
+FAST0905,LNEXPJA,Natural Gas,Other,Natural Gas Exports to Japan in Billion Cubic Feet
+FAST0906,LNEXPSK,Natural Gas,Other,Natural Gas Exports to South Korea in Billion Cubic Feet
+FAST0907,LNIMPNI,Natural Gas,Other,Natural Gas Imports from Nigeria in Billion Cubic Feet
+FAST0908,LOCCBUS,Other,Commercial,Electrical System Energy Losses Proportioned to the Commercial Sector in Trillion Btu
+FAST0909,LORCBUS,Electricity,Residential,Electricity System Energy Losses Proportioned to the Residential Sector in Trillion Btu
+FAST0910,LOTCBUS,Other,Total,Total Electrical Energy System Losses Proportioned to the End-Use Sectors in Trillion Btu
+FAST0911,LUACBUS,Other,Transportation,Lubricants Consumed by the Transportation Sector in Trillion Btu
+FAST0912,LUICBUS,Other,Industrial,Lubricants Consumed by the Industrial Sector in Trillion Btu
+FAST0913,LUICPUS,Other,Industrial,Lubricants Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0914,MGTCPUS,Petroleum,Other,Motor Gasoline Product Supplied in Thousand Barrels per Day
+FAST0915,MMACEUS,Petroleum,Transportation,"Motor Gasoline, Excluding Ethanol, Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide"
+FAST0916,NGBGPUS,Natural Gas,Other,"Natural Gas in Underground Storage, End of Period, Base Gas in Billion Cubic Feet"
+FAST0917,NGECPUS,Natural Gas,All Sectors,"Natural Gas Consumption for Electricity Generation and Useful Thermal Output, All Sectors in Billion Cubic Feet"
+FAST0918,NGEIPUS,Natural Gas,Electric Power,"Natural Gas Consumption for Electricity Generation and Useful Thermal Output, Electric Power Sector in Billion Cubic Feet"
+FAST0919,NGERDUS,Natural Gas,Other,"Average Cost of Natural Gas Receipts at Electric Generating Plants in Dollars per Million Btu, Including Taxes"
+FAST0920,NGEXPCN,Natural Gas,Other,Natural Gas Exports to Canada in Billion Cubic Feet
+FAST0921,NGI1PUS,Natural Gas,Industrial,"Natural Gas Consumption for Electricity Generation, Industrial Sector in Billion Cubic Feet"
+FAST0922,NGIMPMX,Natural Gas,Other,Natural Gas Imports from Mexico in Billion Cubic Feet
+FAST0923,NGNRPUS,Natural Gas,Total,"Natural Gas Rotary Rigs in Operation, Total in Number of Rigs"
+FAST0924,NGTCPUS,Natural Gas,Total,"Natural Gas Consumption, Total in Billion Cubic Feet"
+FAST0925,NGVHPUS,Natural Gas,Transportation,"Natural Gas Consumed by the Transportation Sector, Vehicle Fuel in Billion Cubic Feet"
+FAST0926,NGWGPUS,Natural Gas,Other,"Natural Gas in Underground Storage, End of Period, Working Gas in Billion Cubic Feet"
+FAST0927,NNICEUS,Natural Gas,Industrial,Natural Gas Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0928,NNTCBUS,Natural Gas,Other,Natural Gas Consumption (Excluding Supplemental Gaseous Fuels) in Trillion Btu
+FAST0929,NTC9SUS,Natural Gas,Commercial,"Natural Gas Gas Turbine Plants Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0930,NTL9SUS,Natural Gas,Electric Power,"Natural Gas Gas Turbine Plants Electric Power Sector Generating Units, Capacity Factor in Percent"
+FAST0931,NUOUPUS,Nuclear,Total,"Nuclear Generating Units, Total Operable Units, End of Period in Number"
+FAST0932,NWEIEUS,Biomass,Electric Power,Non-Biomass Waste Electric Power Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0933,NXSIPUS,Natural Gas,Other,"Natural Gas Storage Activity, Injections in Billion Cubic Feet"
+FAST0934,NYC9SUS,Natural Gas,Commercial,"Natural Gas Conventional Steam Plants Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0935,OGDFPUS,Other,Total,"Dry Wells, Total Footage Drilled in Thousand Feet"
+FAST0936,OGHFPUS,Natural Gas,Total,"Crude Oil, Natural Gas, and Dry Wells, Horizontal and Directional Trajectory, Total Footage Drilled in Thousand Feet"
+FAST0937,OGVTPUS,Natural Gas,Other,"Crude Oil and Natural Gas Rotary Rigs in Operation, Vertical Trajectory in Number of Rigs"
+FAST0938,OJI5PUS,Electricity,Industrial,"Electricity Net Generation From Other Fossil Gases, Industrial Sector in Million Kilowatthours"
+FAST0939,OPICBUS,Petroleum,Industrial,Other Petroleum Products Consumed by the Industrial Sector in Trillion Btu
+FAST0940,PAC3PUS,Petroleum,Commercial,"Petroleum Consumption for Electricity Generation and Useful Thermal Output, Commercial Sector in Thousand Barrels"
+FAST0941,PAEPPUS,Petroleum,All Sectors,"Total Petroleum Consumption for Electricity Generation, All Sectors in Thousand Barrels"
+FAST0942,PAEXPCN,Petroleum,Other,Petroleum Exports to Canada in Thousand Barrels per Day
+FAST0943,PAEXPNL,Petroleum,Other,Petroleum Exports to Netherlands in Thousand Barrels per Day
+FAST0944,PAEXPUS,Petroleum,Total,Total Petroleum Exports in Thousand Barrels per Day
+FAST0945,PAICPUS,Petroleum,Industrial,Total Petroleum Consumed by the Industrial Sector in Thousand Barrels per Day
+FAST0946,PAIMPLY,Petroleum,Other,Petroleum Imports From Libya in Thousand Barrels per Day
+FAST0947,PAIMPNI,Petroleum,Other,Petroleum Imports From Nigeria in Thousand Barrels per Day
+FAST0948,PAIMPOO,Petroleum,Other,Petroleum Imports From Other OPEC in Thousand Barrels per Day
+FAST0949,PAIMPUK,Petroleum,Other,Petroleum Imports From United Kingdom in Thousand Barrels per Day
+FAST0950,PAIMPVE,Petroleum,Other,Petroleum Imports From Venezuela in Thousand Barrels per Day
+FAST0951,PARCPUS,Petroleum,Residential,Total Petroleum Consumed by the Residential Sector in Thousand Barrels per Day
+FAST0952,PATCPUS,Petroleum,Other,"Petroleum Products Supplied/Consumption, United States in Thousand Barrels per Day"
+FAST0953,PCCCEUS,Petroleum,Commercial,Petroleum Coke Commercial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0954,PCICEUS,Petroleum,Industrial,Petroleum Coke Industrial Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0955,PMCCBUS,Petroleum,Commercial,Petroleum Consumed by the Commercial Sector (Excluding Biofuels) in Trillion Btu
+FAST0956,PQICBUS,Petroleum,Industrial,Propane Consumed by the Industrial Sector in Trillion Btu
+FAST0957,PYPSPUS,Other,Other,Propylene Stocks in Million Barrels
+FAST0958,PZEXPUS,Petroleum,Other,Propane Exports in Thousand Barrels per Day
+FAST0959,PZICBUS,Petroleum,Industrial,Propane/Propylene Consumed by the Industrial Sector in Trillion Btu
+FAST0960,RBWHUUS,Other,Other,"Average Refiner Price of Residual Fuel Oil, Sulfur Content Less Than or Equal to 1 Percent, Sales for Resale in Dollars per Gallon Excluding Taxes"
+FAST0961,RCRTUUS,Petroleum,Other,"Regular Motor Gasoline, Conventional Gasoline Areas, Average Retail Price in Dollars per Gallon Including Taxes"
+FAST0962,REACBUS,Biomass,Transportation,Total Biomass Energy Consumed by the Transportation Sector in Trillion Btu
+FAST0963,RFACPUS,Other,Transportation,Residual Fuel Oil Consumed by the Transportation Sector in Thousand Barrels per Day
+FAST0964,RFEPPUS,Electricity,All Sectors,"Residual Fuel Oil Consumption for Electricity Generation, All Sectors in Thousand Barrels"
+FAST0965,RFPSPUS,Other,Other,"Residual Fuel Oil Stocks, End of Period in Million Barrels"
+FAST0966,RFTCEUS,Other,Other,Residual Fuel Oil CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0967,RFTCPUS,Other,Other,Residual Fuel Oil Product Supplied in Thousand Barrels per Day
+FAST0968,RFWHUUS,Other,Other,"Average Refiner Price of Residual Fuel Oil, Sales for Resale in Dollars per Gallon Excluding Taxes"
+FAST0969,RQIMBUS,Petroleum,Other,"Petroleum Products, Excluding Biofuels, Imports in Trillion Btu"
+FAST0970,SOC5BUS,Solar,Commercial,Utility-Scale Solar Energy Consumption for Electricity: Commercial Sector in Trillion Btu
+FAST0971,SOC7BUS,Solar,Commercial,Small-Scale Solar Energy Consumption for Electricity: Commercial Sector in Trillion Btu
+FAST0972,SOEGPUS,Solar,Electric Power,Utility-Scale Solar Electricity Net Generation: Electric Power Sector in Million Kilowatthours
+FAST0973,TEACEUS,Other,Transportation,Total Energy Transportation Sector CO2 Emissions in Million Metric Tons of Carbon Dioxide
+FAST0974,TNRCBUS,Other,Residential,End-Use Energy Consumed by the Residential Sector in Trillion Btu
+FAST0975,TNTCBUS,Other,Other,End-Use Energy Consumed by the End-Use Sectors in Trillion Btu
+FAST0976,TXRCBUS,Other,Residential,Total Primary Energy Consumed by the Residential Sector in Trillion Btu
+FAST0977,WDGBPUS,Biomass,Other,"Wood, Net Summer Capacity in Million Kilowatts"
+FAST0978,WDI1BUS,Electricity,Industrial,"Wood Consumption for Electricity Generation, Industrial Sector in Trillion Btu"
+FAST0979,WSCCBUS,Biomass,Commercial,Waste Energy Consumed by the Commercial Sector in Trillion Btu
+FAST0980,WSI1BUS,Electricity,Industrial,"Waste Consumption for Electricity Generation, Industrial Sector in Trillion Btu"
+FAST0981,WSL9PUS,Biomass,Electric Power,"Waste Electric Power Sector, Net Summer Capacity in Million Kilowatts"
+FAST0982,WYC9SUS,Wind,Commercial,"Wind Commercial Sector Generating Units, Capacity Factor in Percent"
+FAST0983,WYTCBUS,Wind,Other,Wind Energy Consumption/Production in Trillion Btu
+FAST0984,ZWHDPC5,Other,Other,"Heating Degree-Days, South Atlantic in Number"
