@@ -1,0 +1,19 @@
+FROM prefecthq/prefect:3-python3.11
+
+# Set working directory
+WORKDIR /app
+
+# Copy flow code, deployments.py, and startup.sh
+COPY . /app
+RUN apt-get update && apt-get install -y curl && rm -rf /var/lib/apt/lists/*
+
+# Install dependencies
+RUN pip install --no-cache-dir -r requirements.txt \
+    && pip install ipykernel papermill \
+    && python -m ipykernel install --user --name python3 --display-name "Python 3"
+
+# Make startup.sh executable
+RUN chmod +x /app/startup_server.sh
+
+# Run startup.sh when container starts
+CMD ["/app/startup_server.sh"]

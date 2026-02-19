@@ -1,0 +1,13 @@
+pandas
+requests
+tenacity
+dbt-core
+dbt-postgres
+psycopg2-binary
+python-dotenv
+pydantic
+papermill
+ipykernel
+matplotlib
+seaborn
+pytest
